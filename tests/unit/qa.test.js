@@ -124,6 +124,7 @@ const AMBIGUOUS = {
   'driver-s-license': ['vehicle', 'file'], file: ['link', 'package'], change: ['postpone'],
   commitment: ['kindness', 'contribution', 'service'], contribution: ['commitment', 'service'],
   kindness: ['commitment', 'service'], treat: ['wrap'], service: ['program'], program: ['service', 'construction'],
+  commit: ['contribute'], estimate: ['convert'], postpone: ['change'], budget: ['payment'],
   figure: ['cartoon'], comedy: ['cartoon'], cartoon: ['comedy'], 'would-rather': ['could'], exchange: ['convert'], convert: ['exchange'],
 };
 test('QA regression: cloze distractors that also fit the sentence are gone', () => {

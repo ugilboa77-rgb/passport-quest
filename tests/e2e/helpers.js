@@ -80,6 +80,7 @@ export async function solveCurrent(page, { wrong = false } = {}) {
         if (wrong && c.id === w.id) {
           const others = await page.locator('.basket').evaluateAll((els, dd) => els.map(e => e.dataset.d).filter(x => x !== dd), c.d);
           await tap(page.locator(`.basket[data-d="${others[0]}"]`));
+          await page.waitForTimeout(750); // אנימציית placed-oops מזיזה את המילה; הקשה מהירה מדי מחטיאה
           await tap(page.locator(`.word-chip[data-id="${c.id}"]`));
         }
         await tap(page.locator(`.basket[data-d="${d}"]`));

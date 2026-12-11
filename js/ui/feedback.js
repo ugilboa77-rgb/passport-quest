@@ -23,6 +23,7 @@ export function showFeedback(container, result, app) {
     // מחליפים את אזור התשובות במשוב, כדי שהכול ייכנס במסך אחד
     container.querySelector('.options')?.remove();
     container.querySelectorAll('.btn:not(.ghost)').forEach(b => { if (b.textContent === 'בדיקה') b.remove(); });
+    container.classList.add('has-feedback');
     container.append(wrap);
     app.tts.sfx(ok ? 'ok' : 'oops');
     next.focus({ preventScroll: true });

@@ -151,7 +151,7 @@ const f5 = [
   ["I ___ the tax yet.", ["haven't paid", "didn't pay"], 'yet בסוף משפט שלילה: Present Perfect.', ['tax']],
   ['We ___ in this city since 2019.', ['have lived', 'lived'], 'since מחבר את העבר להווה: Present Perfect.', ['since']],
   ['She ___ the sights yesterday.', ['saw', 'has seen'], 'yesterday הוא זמן מוגדר: Past Simple.', ['the-sights']],
-  ['___ you ever ___ a foreign currency?', ['Have … used', 'Did … used'], 'ever = ניסיון חיים, בלי זמן מוגדר: Present Perfect.', ['currency']],
+  ['___ you ever ___ a foreign currency?', ['Have … used', 'Did … used'], 'שאלה על ניסיון חיים: Have you ever + V3 (used). אחרי Did לא באה צורת V3.', ['currency']],
   ['They ___ the flight last week.', ['postponed', 'have postponed'], 'last week הוא זמן מוגדר: Past Simple.', ['postpone']],
   // QA: "I lost my wallet. I can't find it!" נכון גם הוא, ולכן הוחלף בפריט חד-משמעי
   ['He ___ slim since he started running.', ['has been', 'was'], 'since מחבר את העבר להווה (הוא עדיין רזה): Present Perfect.', ['slim', 'since']],

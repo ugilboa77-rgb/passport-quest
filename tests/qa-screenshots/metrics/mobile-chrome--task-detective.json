@@ -9,6 +9,16 @@
   "layout": [],
   "verticalOverflow": 0
  },
+ "390x844": {
+  "smallButtons": [],
+  "smallText": [
+   "SPAN.progress-count:15",
+   "P.task-kind:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 0
+ },
  "landscape": {
   "smallButtons": [],
   "smallText": [
@@ -17,6 +27,6 @@
   ],
   "clipped": [],
   "layout": [],
-  "verticalOverflow": 38
+  "verticalOverflow": 58
  }
 }

@@ -251,6 +251,10 @@ span.c-aux, span.c-v3 { border: 0; }
 .feedback.ok .fb-title { color: var(--ok); }
 .feedback.oops .fb-title { color: var(--oops); }
 .feedback-wrap { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+/* QA-10: אחרי תשובה, אזורי הגרירה הגדולים מתקפלים כדי שהמשוב ייכנס במסך אחד ב-360×640.
+   התשובה הנכונה מוצגת במשוב עצמו. */
+.task.has-feedback .pairs, .task.has-feedback .baskets, .task.has-feedback .pool,
+.task.has-feedback .tiles, .task.has-feedback .build, .task.has-feedback .task-kind { display: none; }
 
 /* timeline */
 .timeline { direction: ltr; position: relative; height: 70px; margin: 8px 6px; }
@@ -328,4 +332,4 @@ details.district-group > summary { min-height: var(--tap); display: flex; align-
 .gap.ok::before { content: "✓ "; }
 .gap.oops { color: var(--oops); border-color: var(--oops); }
 .gap.oops::before { content: "✗ "; }
-.drop-gap { cursor: pointer; min-height: 1.6em; padding: 0 6px; }
+.drop-gap { cursor: pointer; min-height: 48px; min-width: 5.5em; padding: 0 8px; line-height: 44px; vertical-align: middle; } /* QA-14: יעד הקשה של 48px */

@@ -101,7 +101,7 @@ export function towerScreen(app) {
     },
       h('span', { class: 'f-num' }, f.floor),
       h('span', { class: 'stack', style: { gap: '0', flex: 1 } }, h('b', {}, mixed(f.titleHe)),
-        h('span', { class: 'muted' }, done ? '✓ הושלמה' : open ? `${Math.min(n, S.FLOOR_GOAL)} / ${S.FLOOR_GOAL}` : `🔒 נפתחת אחרי ${f.floor - 1} חותמות`)));
+        h('span', { class: 'muted' }, done ? '✓ הושלמה' : open ? `${Math.min(n, S.FLOOR_GOAL)}/${S.FLOOR_GOAL}` : `🔒 נפתחת אחרי ${f.floor - 1} חותמות`)));
   });
   app.mount(h('div', { class: 'screen' },
     h('p', {}, 'כל חותמת בדרכון פותחת קומה נוספת. כל המשפטים בנויים ממילות הרשימה.'),

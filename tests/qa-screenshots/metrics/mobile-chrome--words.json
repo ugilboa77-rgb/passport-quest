@@ -10,6 +10,17 @@
   "layout": [],
   "verticalOverflow": 1120
  },
+ "390x844": {
+  "smallButtons": [],
+  "smallText": [
+   "SPAN.status learning:15",
+   "SPAN.status mastered:15",
+   "SPAN.status new:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 868
+ },
  "landscape": {
   "smallButtons": [],
   "smallText": [

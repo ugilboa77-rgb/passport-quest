@@ -9,6 +9,16 @@
   "layout": [],
   "verticalOverflow": 156
  },
+ "390x844": {
+  "smallButtons": [],
+  "smallText": [
+   "SPAN.sub:15",
+   "SPAN.:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 0
+ },
  "landscape": {
   "smallButtons": [],
   "smallText": [

@@ -47,6 +47,7 @@ export async function runRound(app, items, { boss = false, grammarFloor = null }
     const p = round.progress;
     ui.setProgress(p.done, p.total);
     ui.task.replaceChildren();
+    ui.task.classList.remove('has-feedback');
     let result;
     if (item.grammar) {
       const g = app.gById[item.id];
@@ -71,6 +72,7 @@ export async function runRound(app, items, { boss = false, grammarFloor = null }
         if (quit) break;
         if (item.isNew) session.newWords.add(w.id);
         S.markLearned(app.state, w.id);
+        app.save(); // QA-21: רענון מיד אחרי כרטיס לימוד לא מאבד אותו
         ui.task.replaceChildren();
       }
       let mode = item.mode;

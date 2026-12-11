@@ -12,7 +12,7 @@
   "distractors": [
    "income",
    "savings",
-   "payment"
+   "wallet"
   ],
   "altMeaning": null,
   "family": null,
@@ -388,7 +388,7 @@
   "target": "estimated",
   "exampleHe": "הוא העריך את עלות הטיול.",
   "distractors": [
-   "convert",
+   "savings",
    "be-short-of",
    "exchange"
   ],
@@ -613,8 +613,8 @@
   "exampleHe": "הם דחו את הטיסה ליום שני.",
   "distractors": [
    "stay",
-   "change",
-   "keep-in-touch"
+   "keep-in-touch",
+   "broad"
   ],
   "altMeaning": null,
   "family": null,
@@ -813,7 +813,7 @@
   "target": "committed",
   "exampleHe": "היא התחייבה לעזור במקלט כל שבוע.",
   "distractors": [
-   "contribute",
+   "surround",
    "represent",
    "seek"
   ],

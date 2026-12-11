@@ -55,7 +55,8 @@ export function audioButton(text, tts, label = 'השמעה') {
 }
 
 /** טקסט מעורב: כל רצף באנגלית נעטף ב-span lang=en dir=ltr, כדי שהסדר לא יתהפך */
-const LATIN_RUN = /([A-Za-z][A-Za-z0-9'’\/+…\-]*(?:[ .,?!:]+[A-Za-z0-9][A-Za-z0-9'’\/+…\-]*)*[.?!]?)/g;
+// QA-28: גם " + " בין מילים לטיניות שייך לאותו רצף, כדי ש-"have/has + V3" לא יתהפך
+const LATIN_RUN = /([A-Za-z][A-Za-z0-9'’\/+…\-]*(?:[ .,?!:+]+[A-Za-z0-9][A-Za-z0-9'’\/+…\-]*)*[.?!]?)/g;
 export function mixed(text) {
   const frag = document.createDocumentFragment();
   String(text).split(LATIN_RUN).forEach((part, i) => {

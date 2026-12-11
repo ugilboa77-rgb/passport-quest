@@ -8,7 +8,8 @@ import { words, grammar, baseState, masteredWords, doneFloor, withState, solveCu
 const ids = d => words.filter(w => w.district === d).map(w => w.id);
 const floorIds = f => grammar.items.filter(i => i.floor === f).slice(0, 10).map(i => i.id);
 const proj = info => info.project.name.replace(/\s+/g, '-').toLowerCase();
-const qshot = (page, info, name) => page.screenshot({ path: `tests/qa-screenshots/${proj(info)}--${name}.png` });
+// צילומים מלאים יצאו מהיקף ה-QA; מפעילים עם QA_SHOTS=1
+const qshot = (page, info, name) => (process.env.QA_SHOTS ? page.screenshot({ path: `tests/qa-screenshots/${proj(info)}--${name}.png` }) : Promise.resolve());
 const allDone = () => baseState({
   words: masteredWords(words.map(w => w.id)),
   floors: { 1: doneFloor(floorIds(1)), 2: doneFloor(floorIds(2)), 3: doneFloor(floorIds(3)), 4: doneFloor(floorIds(4)), 5: doneFloor(floorIds(5)) },
@@ -47,6 +48,8 @@ test.describe('QA', () => {
       await expect(fb).toContainText('התשובה הנכונה');
       await expect(fb.locator('p', { hasText: '💡' }), `type ${type} has no Hebrew explanation`).toHaveCount(1);
       overflow[`${type}:${id}`] = await verticalOverflow(page);
+      // QA-10: המשוב נכנס במסך אחד ב-360×640
+      if (info.project.name === 'Mobile Chrome') expect(overflow[`${type}:${id}`], `type ${type} feedback needs scrolling`).toBeLessThanOrEqual(2);
       expect(await layoutIssues(page)).toEqual([]);
       // הכפתור "המשך" חייב להיות גלוי גם כשהמשוב ארוך (QA-M: גלילה במשוב ב-360×640)
       await expect(page.locator('.feedback-wrap .btn')).toBeInViewport();
@@ -81,6 +84,32 @@ test.describe('QA', () => {
         expect(await layoutIssues(page), `${w.id} / ${seed}`).toEqual([]);
       }
     }
+  });
+
+  test('phone display: 48px drop target, "have/has + V3" stays left-to-right, floor progress "0/10"', async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 640 });
+    await withState(page, baseState(), '#/demo/13:g4-061');
+    await page.waitForFunction(() => window.__pq?.current?.grammar);
+    expect((await page.locator('.drop-gap').boundingBox()).height).toBeGreaterThanOrEqual(48);
+    await goHash(page, '#/tower');
+    const run = page.locator('.floor-btn [lang="en"]', { hasText: 'have/has + V3' });
+    await expect(run).toHaveCount(1);
+    await expect(page.getByText('0/10').first()).toBeVisible();
+  });
+
+  // הקשה על מילה שכבר בסל נחשבת הקשה על הסל (בדיקת התנהגות)
+  test('sort task: tapping on a word already inside a basket drops into that basket', async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 640 });
+    await withState(page, baseState(), '#/demo/9:accommodations');
+    await page.waitForFunction(() => window.__pq?.current?.word && document.querySelector('.basket'));
+    const chips = await page.locator('.pool .word-chip').evaluateAll(els => els.map(e => ({ id: e.dataset.id, d: e.dataset.d })));
+    for (const c of chips) {
+      await page.locator(`.word-chip[data-id="${c.id}"]`).click();
+      const placed = page.locator(`.basket[data-d="${c.d}"] .word-chip`);
+      if (await placed.count()) await placed.first().click({ force: true }); // מקישים על המילה שבסל, לא על הסל
+      else await page.locator(`.basket[data-d="${c.d}"]`).click();
+    }
+    await expect(page.locator('.feedback')).toBeVisible();
   });
 
   test('a mistake in a real round brings back a similar item (re-learn card + other direction)', async ({ page }) => {
@@ -142,7 +171,8 @@ test.describe('QA', () => {
       const m = await solveCurrent(page);
       if (m === 1) await page.waitForTimeout(150); else await continueFeedback(page, m);
     }
-    const answered = () => page.evaluate(() => JSON.stringify(Object.fromEntries(Object.entries(window.__pq.state.words).filter(([, w]) => w.modes.length || w.wrong))));
+    // QA-21: גם כרטיס לימוד שאושר נשמר מיד
+    const answered = () => page.evaluate(() => JSON.stringify(window.__pq.state.words));
     const before = await answered();
     await page.reload();
     await page.waitForFunction(() => window.__pq && window.__pq.words.length === 96);
@@ -301,7 +331,7 @@ test.describe('QA', () => {
   for (const [name, st, hash] of SCREENS) {
     test(`screen ${name}: no horizontal overflow (360×640, landscape / desktop); screenshot + metrics`, async ({ page }, info) => {
       const errs = watchErrors(page);
-      const sizes = info.project.name === 'Desktop Chrome' ? [['desktop', null]] : [['360x640', { width: 360, height: 640 }], ['landscape', { width: 740, height: 360 }]];
+      const sizes = info.project.name === 'Desktop Chrome' ? [['desktop', null]] : [['360x640', { width: 360, height: 640 }], ['390x844', { width: 390, height: 844 }], ['landscape', { width: 740, height: 360 }]];
       const out = {};
       for (const [sz, vp] of sizes) {
         if (vp) await page.setViewportSize(vp);
