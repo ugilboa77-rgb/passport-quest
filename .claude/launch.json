@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "passport-quest", "runtimeExecutable": "node", "runtimeArgs": ["tests/serve.mjs"], "port": 4173 }
+  ]
+}
