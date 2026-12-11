@@ -143,9 +143,9 @@ test.describe('Passport Quest', () => {
     await withState(page, all, '#/map');
     await page.getByRole('button', { name: /יומן המסע/ }).click();
     for (let i = 0; i < 5; i++) {
-      await page.getByRole('radio', { name: 'My friend' }).click();
+      await page.getByRole('radio', { name: 'My brother' }).click();
       await page.getByRole('radio', { name: 'have', exact: true }).click();
-      await expect(page.getByText('כמעט! עם My friend משתמשים ב-has.')).toBeVisible();
+      await expect(page.getByText('כמעט! עם My brother משתמשים ב-has.')).toBeVisible();
       await page.getByRole('radio', { name: 'has', exact: true }).click();
       await page.locator('[aria-label^="מה עשיתם"] .opt').first().click();
       if (i === 0) await shot(page, info, '09-journal');

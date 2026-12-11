@@ -1,0 +1,26 @@
+{
+ "360x640": {
+  "smallButtons": [
+   "מקום חסר:32"
+  ],
+  "smallText": [
+   "SPAN.progress-count:15",
+   "P.task-kind:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 0
+ },
+ "landscape": {
+  "smallButtons": [
+   "מקום חסר:32"
+  ],
+  "smallText": [
+   "SPAN.progress-count:15",
+   "P.task-kind:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 17
+ }
+}

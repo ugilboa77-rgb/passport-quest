@@ -52,9 +52,9 @@
   "target": "income",
   "exampleHe": "ההכנסה שלהם גדלה השנה.",
   "distractors": [
-   "budget",
-   "savings",
-   "tax"
+   "receipt",
+   "billion",
+   "wallet"
   ],
   "altMeaning": null,
   "family": null,
@@ -73,7 +73,7 @@
   "target": "tax",
   "exampleHe": "כבר שילמתי את המס.",
   "distractors": [
-   "payment",
+   "wallet",
    "receipt",
    "income"
   ],
@@ -94,8 +94,8 @@
   "target": "savings",
   "exampleHe": "היא הוציאה את כל החסכונות שלה על אופניים חדשים.",
   "distractors": [
-   "income",
-   "budget",
+   "receipt",
+   "rate",
    "property"
   ],
   "altMeaning": null,
@@ -115,9 +115,9 @@
   "target": "payment",
   "exampleHe": "עוד לא קיבלנו את התשלום.",
   "distractors": [
-   "receipt",
-   "tax",
-   "sale"
+   "sale",
+   "rate",
+   "economy"
   ],
   "altMeaning": null,
   "family": {
@@ -146,9 +146,9 @@
   "target": "receipt",
   "exampleHe": "שמרת את הקבלה?",
   "distractors": [
-   "payment",
-   "wallet",
-   "tip"
+   "sale",
+   "rate",
+   "economy"
   ],
   "altMeaning": null,
   "family": {
@@ -177,7 +177,7 @@
   "target": "tip",
   "exampleHe": "הוא השאיר טיפ גדול למלצר.",
   "distractors": [
-   "payment",
+   "receipt",
    "rate",
    "sale"
   ],
@@ -252,9 +252,9 @@
   "target": "wallet",
   "exampleHe": "אוי לא! איבדתי את הארנק שלי.",
   "distractors": [
-   "receipt",
-   "property",
-   "currency"
+   "tax",
+   "rate",
+   "economy"
   ],
   "altMeaning": null,
   "family": null,
@@ -275,7 +275,7 @@
   "distractors": [
    "rate",
    "currency",
-   "convert"
+   "tip"
   ],
   "altMeaning": null,
   "family": null,
@@ -294,9 +294,9 @@
   "target": "economy",
   "exampleHe": "הכלכלה השתפרה מאז השנה שעברה.",
   "distractors": [
-   "income",
-   "budget",
-   "billion"
+   "billion",
+   "wallet",
+   "receipt"
   ],
   "altMeaning": null,
   "family": {
@@ -368,7 +368,7 @@
   "exampleHe": "חסר לנו כסף החודש.",
   "distractors": [
    "estimate",
-   "convert",
+   "exchange",
    "savings"
   ],
   "altMeaning": null,
@@ -410,8 +410,8 @@
   "exampleHe": "המרתי את השקלים שלי לדולרים.",
   "distractors": [
    "estimate",
-   "exchange",
-   "be-short-of"
+   "be-short-of",
+   "savings"
   ],
   "altMeaning": null,
   "family": {
@@ -503,9 +503,9 @@
   "target": "driver's license",
   "exampleHe": "אחי בדיוק קיבל רישיון נהיגה.",
   "distractors": [
-   "vehicle",
-   "tire",
-   "file"
+   "the-sights",
+   "broad",
+   "spare"
   ],
   "altMeaning": null,
   "family": null,
@@ -566,9 +566,9 @@
   "target": "package",
   "exampleHe": "הדוור הביא לך חבילה.",
   "distractors": [
-   "file",
    "link",
-   "tire"
+   "broad",
+   "the-sights"
   ],
   "altMeaning": null,
   "family": null,
@@ -742,8 +742,8 @@
   "target": "file",
   "exampleHe": "שלחתי לך את הקובץ עם התמונות שלנו.",
   "distractors": [
-   "link",
-   "package",
+   "tire",
+   "vehicle",
    "driver-s-license"
   ],
   "altMeaning": {
@@ -788,9 +788,9 @@
   "target": "changed",
   "exampleHe": "שינינו את התוכניות שלנו.",
   "distractors": [
-   "postpone",
    "stay",
-   "keep-in-touch"
+   "keep-in-touch",
+   "miss-someone"
   ],
   "altMeaning": {
    "he": "להחליף (כסף)",
@@ -844,9 +844,9 @@
   "target": "commitment",
   "exampleHe": "המחויבות שלך לבעלי החיים הייתה מדהימה.",
   "distractors": [
-   "contribution",
-   "kindness",
-   "service"
+   "bandage",
+   "organizer",
+   "construction"
   ],
   "altMeaning": null,
   "family": {
@@ -875,9 +875,9 @@
   "target": "contributed",
   "exampleHe": "הרבה אנשים תרמו כסף למקלט.",
   "distractors": [
-   "commit",
    "represent",
-   "surround"
+   "surround",
+   "wrap"
   ],
   "altMeaning": null,
   "family": {
@@ -906,9 +906,9 @@
   "target": "contribution",
   "exampleHe": "התרומה שלך עזרה להרבה כלבים.",
   "distractors": [
-   "commitment",
-   "reward",
-   "service"
+   "bandage",
+   "successfully",
+   "surround"
   ],
   "altMeaning": null,
   "family": {
@@ -968,9 +968,9 @@
   "target": "kindness",
   "exampleHe": "מעולם לא שכחנו את טוב הלב שלה.",
   "distractors": [
-   "commitment",
-   "reward",
-   "service"
+   "construction",
+   "successfully",
+   "surround"
   ],
   "altMeaning": null,
   "family": {
@@ -1043,7 +1043,7 @@
   "distractors": [
    "be-willing-to",
    "bring-someone-happiness",
-   "commit"
+   "wish-somebody-luck"
   ],
   "altMeaning": null,
   "family": null,
@@ -1105,8 +1105,8 @@
   "exampleHe": "הווטרינר טיפל בחתול הפצוע.",
   "distractors": [
    "surround",
-   "wrap",
-   "seek"
+   "seek",
+   "represent"
   ],
   "altMeaning": {
    "he": "לפנק",
@@ -1139,9 +1139,9 @@
   "target": "service",
   "exampleHe": "המקלט הציע שירות חינם לבעלי חיות מחמד.",
   "distractors": [
-   "program",
    "client",
-   "reward"
+   "construction",
+   "kindness"
   ],
   "altMeaning": null,
   "family": null,
@@ -1265,9 +1265,9 @@
   "target": "program",
   "exampleHe": "המקלט התחיל תוכנית חדשה לילדים.",
   "distractors": [
-   "service",
-   "construction",
-   "client"
+   "client",
+   "kindness",
+   "successfully"
   ],
   "altMeaning": null,
   "family": null,
@@ -1454,9 +1454,9 @@
   "target": "stranger",
   "exampleHe": "אדם זר שאל אותי איך מגיעים.",
   "distractors": [
-   "figure",
-   "youth",
-   "identity"
+   "identity",
+   "leisure",
+   "stress"
   ],
   "altMeaning": null,
   "family": null,
@@ -1476,7 +1476,7 @@
   "exampleHe": "הוא בילה את נעוריו בכפר קטן.",
   "distractors": [
    "identity",
-   "leisure",
+   "favor",
    "stranger"
   ],
   "altMeaning": null,
@@ -1496,7 +1496,7 @@
   "target": "identity",
   "exampleHe": "הראית את תעודת הזהות שלך?",
   "distractors": [
-   "youth",
+   "stress",
    "figure",
    "favor"
   ],
@@ -1569,9 +1569,9 @@
   "target": "figure",
   "exampleHe": "ציירתי דמות מצחיקה במחברת שלי.",
   "distractors": [
-   "stranger",
-   "cartoon",
-   "comedy"
+   "comedy",
+   "leisure",
+   "identity"
   ],
   "altMeaning": {
    "he": "מספר, ספרה",
@@ -1615,9 +1615,9 @@
   "target": "comedy",
   "exampleHe": "ראית את הקומדיה החדשה?",
   "distractors": [
-   "cartoon",
    "leisure",
-   "stress"
+   "stress",
+   "favor"
   ],
   "altMeaning": null,
   "family": null,
@@ -1636,9 +1636,9 @@
   "target": "cartoon",
   "exampleHe": "אחי הקטן צפה בסרט המצויר הזה עשר פעמים.",
   "distractors": [
-   "comedy",
    "figure",
-   "leisure"
+   "leisure",
+   "stress"
   ],
   "altMeaning": null,
   "family": null,
@@ -2101,7 +2101,7 @@
   "distractors": [
    "don-t-mind",
    "i-suppose",
-   "could"
+   "wonder"
   ],
   "altMeaning": null,
   "family": null,

@@ -224,7 +224,9 @@ mark.target { background: transparent; color: var(--accent); font-weight: 700; t
 .pair-item.matched::before { content: "✓ "; color: var(--ok); }
 .pair-item.shake { border-color: var(--oops); background: var(--oops-bg); animation: shake .3s; }
 @keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
-.baskets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.baskets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+/* QA: מילה ארוכה (accommodations) שהוכנסה לסל הרחיבה את הסל וגרמה לגלילה אופקית ב-360px */
+.basket .word-chip { max-width: 100%; padding: 6px 8px; overflow-wrap: anywhere; hyphens: auto; }
 .basket { min-height: 96px; border: 2px dashed var(--line); border-radius: 14px; padding: 6px; display: flex; flex-direction: column; align-items: center; gap: 4px; background: var(--surface); }
 .basket .b-title { font-size: .9375rem; text-align: center; line-height: 1.2; }
 .pool { display: flex; flex-wrap: wrap; gap: var(--gap); justify-content: center; min-height: 56px; }

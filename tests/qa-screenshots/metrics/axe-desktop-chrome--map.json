@@ -1,0 +1,8 @@
+[
+ {
+  "id": "color-contrast",
+  "impact": "serious",
+  "n": 3,
+  "sample": "button[aria-label=\"מרכז ההתנדבות, נעול\"] > .sub"
+ }
+]

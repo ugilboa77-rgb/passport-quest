@@ -1,0 +1,20 @@
+{
+ "360x640": {
+  "smallButtons": [],
+  "smallText": [
+   "P.task-kind:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 236
+ },
+ "landscape": {
+  "smallButtons": [],
+  "smallText": [
+   "P.task-kind:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 492
+ }
+}

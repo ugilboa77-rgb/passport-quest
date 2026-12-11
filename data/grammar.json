@@ -1369,7 +1369,7 @@
    "options": [
     "yet",
     "just",
-    "already"
+    "never"
    ],
    "explainHe": "yet בסוף שאלה = כבר? / עד עכשיו?",
    "wordIds": [
@@ -1623,14 +1623,15 @@
    "id": "g5-087",
    "floor": 5,
    "type": 14,
-   "prompt": "I ___ my wallet. I can't find it!",
+   "prompt": "He ___ slim since he started running.",
    "options": [
-    "have lost",
-    "lost"
+    "has been",
+    "was"
    ],
-   "explainHe": "התוצאה חשובה עכשיו (אין לי ארנק), ואין זמן מוגדר: Present Perfect.",
+   "explainHe": "since מחבר את העבר להווה (הוא עדיין רזה): Present Perfect.",
    "wordIds": [
-    "wallet"
+    "slim",
+    "since"
    ]
   },
   {
@@ -1651,12 +1652,12 @@
    "id": "g5-089",
    "floor": 5,
    "type": 14,
-   "prompt": "We ___ in touch for ten years.",
+   "prompt": "We ___ in touch for ten years, and we still talk every week.",
    "options": [
     "have kept",
     "kept"
    ],
-   "explainHe": "for + משך שנמשך עד היום: Present Perfect.",
+   "explainHe": "for + משך שנמשך עד היום (still): Present Perfect.",
    "wordIds": [
     "keep-in-touch"
    ]
@@ -1804,11 +1805,11 @@
    "variant": "findWrong",
    "prompt": "איזה משפט שגוי?",
    "options": [
-    "Did you ever lose your wallet?",
+    "Have you lost your wallet yesterday?",
     "Have you ever lost your wallet?",
-    "I lost my wallet last week."
+    "Did you lose your wallet yesterday?"
    ],
-   "explainHe": "לשאלת \"האם אי פעם\" משתמשים ב-Have you ever…?",
+   "explainHe": "עם yesterday (זמן מוגדר) לא משתמשים ב-Present Perfect, גם לא בשאלה.",
    "wordIds": [
     "wallet"
    ]
@@ -1833,10 +1834,16 @@
  "journal": {
   "subjects": [
    "I",
-   "My friend",
-   "My family",
-   "We"
+   "We",
+   "My brother",
+   "My sister"
   ],
+  "possessive": {
+   "I": "my",
+   "We": "our",
+   "My brother": "his",
+   "My sister": "her"
+  },
   "sentences": [
    {
     "predicates": [
@@ -1866,7 +1873,7 @@
      ],
      [
       "done",
-      "my best to help others",
+      "{poss} best to help others",
       "do-one-s-best"
      ],
      [
@@ -1885,7 +1892,7 @@
      ],
      [
       "missed",
-      "my grandmother",
+      "{poss} grandmother",
       "miss-someone"
      ],
      [
@@ -1917,8 +1924,8 @@
    {
     "predicates": [
      [
-      "saved",
-      "money in my savings",
+      "added",
+      "money to {poss} savings",
       "savings"
      ],
      [

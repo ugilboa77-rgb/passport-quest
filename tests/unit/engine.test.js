@@ -160,3 +160,16 @@ test('simulation: a 75% student also finishes', () => {
   const { rounds, state } = simulate(() => rng() < 0.75, { maxRounds: 5000 });
   assert.ok(S.isGameComplete(state, words), `not complete after ${rounds} rounds`);
 });
+
+// QA-02: גישה ל-localStorage שזורקת (אחסון חסום) לא מקריסה את load/save/clear
+test('load/save/clear survive a localStorage getter that throws', () => {
+  const desc = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  Object.defineProperty(globalThis, 'localStorage', { configurable: true, get() { throw new Error('SecurityError'); } });
+  try {
+    assert.equal(S.load(), null);
+    assert.equal(S.save(S.newState()), false);
+    assert.doesNotThrow(() => S.clear());
+  } finally {
+    if (desc) Object.defineProperty(globalThis, 'localStorage', desc); else delete globalThis.localStorage;
+  }
+});

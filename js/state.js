@@ -41,17 +41,23 @@ export function wordState(state, id) {
 }
 
 // ---------- אחסון ----------
-export function load(storage = globalThis.localStorage) {
+// QA: כשהדפדפן חוסם אחסון (למשל "חסימת כל העוגיות"), עצם הגישה ל-localStorage זורקת SecurityError.
+// לכן הגישה נעשית בתוך try, ולא כערך ברירת מחדל של פרמטר (שמחושב מחוץ ל-try ומקריס את הטעינה).
+function defaultStorage() {
+  try { return globalThis.localStorage || null; } catch { return null; }
+}
+export function load(storage = defaultStorage()) {
   try {
     const raw = storage && storage.getItem(STORAGE_KEY);
     if (!raw) return null;
     return migrate(JSON.parse(raw));
   } catch { return null; }
 }
-export function save(state, storage = globalThis.localStorage) {
-  try { storage && storage.setItem(STORAGE_KEY, JSON.stringify(state)); return true; } catch { return false; }
+export function save(state, storage = defaultStorage()) {
+  if (!storage) return false;
+  try { storage.setItem(STORAGE_KEY, JSON.stringify(state)); return true; } catch { return false; }
 }
-export function clear(storage = globalThis.localStorage) {
+export function clear(storage = defaultStorage()) {
   try { storage && storage.removeItem(STORAGE_KEY); } catch { /* ignore */ }
 }
 function migrate(s) {

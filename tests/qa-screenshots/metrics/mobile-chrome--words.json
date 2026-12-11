@@ -1,0 +1,24 @@
+{
+ "360x640": {
+  "smallButtons": [],
+  "smallText": [
+   "SPAN.status learning:15",
+   "SPAN.status mastered:15",
+   "SPAN.status new:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 1120
+ },
+ "landscape": {
+  "smallButtons": [],
+  "smallText": [
+   "SPAN.status learning:15",
+   "SPAN.status mastered:15",
+   "SPAN.status new:15"
+  ],
+  "clipped": [],
+  "layout": [],
+  "verticalOverflow": 1352
+ }
+}

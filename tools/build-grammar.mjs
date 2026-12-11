@@ -129,7 +129,7 @@ const f4_jay = [
   ["We haven't received the payment ___.", ['yet', 'already', 'just'], 'yet בא בסוף משפט שלילה או שאלה.', ['payment']],
   ['I have ___ paid the tax. I did it before you asked.', ['already', 'yet', 'just'], 'already = כבר, מוקדם מהצפוי. בא בין have ל-V3.', ['tax']],
   ['My brother has ___ got his driver\'s license – one minute ago!', ['just', 'yet', 'already'], 'just = הרגע, ממש עכשיו. בא בין have ל-V3.', ['driver-s-license']],
-  ['Have you converted your money ___?', ['yet', 'just', 'already'], 'yet בסוף שאלה = כבר? / עד עכשיו?', ['convert']],
+  ['Have you converted your money ___?', ['yet', 'just', 'never'], 'yet בסוף שאלה = כבר? / עד עכשיו?', ['convert']],
   ['She has ___ wrapped the gift. Look, it is ready!', ['already', 'yet', 'never'], 'already במשפט חיובי = כבר.', ['wrap']],
   ['The organizer has ___ arrived. He is taking off his coat.', ['just', 'yet', 'ever'], 'just = הרגע קרה.', ['organizer']],
 ];
@@ -153,9 +153,10 @@ const f5 = [
   ['She ___ the sights yesterday.', ['saw', 'has seen'], 'yesterday הוא זמן מוגדר: Past Simple.', ['the-sights']],
   ['___ you ever ___ a foreign currency?', ['Have … used', 'Did … used'], 'ever = ניסיון חיים, בלי זמן מוגדר: Present Perfect.', ['currency']],
   ['They ___ the flight last week.', ['postponed', 'have postponed'], 'last week הוא זמן מוגדר: Past Simple.', ['postpone']],
-  ['I ___ my wallet. I can\'t find it!', ['have lost', 'lost'], 'התוצאה חשובה עכשיו (אין לי ארנק), ואין זמן מוגדר: Present Perfect.', ['wallet']],
+  // QA: "I lost my wallet. I can't find it!" נכון גם הוא, ולכן הוחלף בפריט חד-משמעי
+  ['He ___ slim since he started running.', ['has been', 'was'], 'since מחבר את העבר להווה (הוא עדיין רזה): Present Perfect.', ['slim', 'since']],
   ['He ___ for the job in 2024.', ['applied', 'has applied'], 'in 2024 הוא זמן מוגדר: Past Simple.', ['apply']],
-  ['We ___ in touch for ten years.', ['have kept', 'kept'], 'for + משך שנמשך עד היום: Present Perfect.', ['keep-in-touch']],
+  ['We ___ in touch for ten years, and we still talk every week.', ['have kept', 'kept'], 'for + משך שנמשך עד היום (still): Present Perfect.', ['keep-in-touch']],
   ['I ___ your brother the other day.', ['met', 'have met'], 'the other day = לפני כמה ימים, זמן בעבר: Past Simple.', ['the-other-day']],
   ['She ___ a vegetarian since she was ten.', ['has been', 'was'], 'since מחבר את העבר להווה: Present Perfect.', ['vegetarian', 'since']],
   ['The vet ___ the cat two hours ago.', ['treated', 'has treated'], 'ago מסמן זמן מוגדר: Past Simple.', ['treat']],
@@ -169,7 +170,8 @@ const f5_wrong = [
   [['She has seen the sights yesterday.', 'She saw the sights yesterday.', 'She has seen the sights.'], 'עם yesterday לא משתמשים ב-Present Perfect.', ['the-sights']],
   [['We live here since 2019.', 'We have lived here since 2019.', 'We moved here in 2019.'], 'עם since צריך Present Perfect: have lived.', ['since']],
   [['He has applied for the job last month.', 'He applied for the job last month.', 'He has just applied for the job.'], 'last month הוא זמן מוגדר: Past Simple.', ['apply']],
-  [['Did you ever lose your wallet?', 'Have you ever lost your wallet?', 'I lost my wallet last week.'], 'לשאלת "האם אי פעם" משתמשים ב-Have you ever…?', ['wallet']],
+  // QA: "Did you ever lose your wallet?" הוא משפט תקין (בעיקר באנגלית אמריקאית), ולכן לא יכול להיות "המשפט השגוי"
+  [['Have you lost your wallet yesterday?', 'Have you ever lost your wallet?', 'Did you lose your wallet yesterday?'], 'עם yesterday (זמן מוגדר) לא משתמשים ב-Present Perfect, גם לא בשאלה.', ['wallet']],
   [['They have postponed the trip two days ago.', 'They postponed the trip two days ago.', "They haven't postponed the trip yet."], 'ago מסמן זמן מוגדר: Past Simple.', ['postpone']],
 ];
 for (const [o, e, w] of f5_wrong) add(5, 14, { variant: 'findWrong', prompt: 'איזה משפט שגוי?', options: o, explainHe: e, wordIds: w });
@@ -218,13 +220,15 @@ const lessons = {
 const data = { floors, lessons, items, journal: buildJournal() };
 function buildJournal() {
   return {
-    subjects: ['I', 'My friend', 'My family', 'We'],
+    // {poss} מוחלף לפי הנושא, כדי שלא ייווצר "We have done my best" (ממצא QA)
+    subjects: ['I', 'We', 'My brother', 'My sister'],
+    possessive: { I: 'my', We: 'our', 'My brother': 'his', 'My sister': 'her' },
     sentences: [
       { predicates: [['visited', 'the sights of a new city', 'the-sights'], ['found', 'a lovely café', 'caf'], ['stayed', 'at great accommodations', 'accommodations']] },
-      { predicates: [['contributed', 'to an animal shelter', 'contribute'], ['done', 'my best to help others', 'do-one-s-best'], ['treated', 'a hurt bird kindly', 'treat']] },
-      { predicates: [['kept', 'in touch with an old friend', 'keep-in-touch'], ['missed', 'my grandmother', 'miss-someone'], ['met', 'a kind stranger', 'stranger']] },
+      { predicates: [['contributed', 'to an animal shelter', 'contribute'], ['done', '{poss} best to help others', 'do-one-s-best'], ['treated', 'a hurt bird kindly', 'treat']] },
+      { predicates: [['kept', 'in touch with an old friend', 'keep-in-touch'], ['missed', '{poss} grandmother', 'miss-someone'], ['met', 'a kind stranger', 'stranger']] },
       { predicates: [['faced', 'a lot of stress', 'stress'], ['applied', 'for a summer program', 'program'], ['had', 'an amazing experience', 'experience']] },
-      { predicates: [['saved', 'money in my savings', 'savings'], ['converted', 'shekels into dollars', 'convert'], ['planned', 'a budget for a trip', 'budget']] },
+      { predicates: [['added', 'money to {poss} savings', 'savings'], ['converted', 'shekels into dollars', 'convert'], ['planned', 'a budget for a trip', 'budget']] },
     ],
     endings: ['', 'since 2024', 'for a long time', 'this year'],
   };

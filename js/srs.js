@@ -92,7 +92,10 @@ export function buildRound(words, wordStates, { size = 8, audio = false, rng = M
   if (!onlyWeak) {
     const newSoFar = picked.filter(w => !st(w.id).seen).length;
     take(fresh, Math.max(0, maxNew - newSoFar));
-    take(done, size);
+    // מילים בשליטה: לכל היותר מילה אחת לחזרה (לא מתא 5). סבב שלם של מילים בשליטה רק כשאין מה לתרגל ("סבב סיכום").
+    // QA: בלי ההגבלה, כל טעות במילה שכבר בשליטה החזירה אותה לתא 1, ותלמיד עם 60% הצלחה לא סיים לעולם.
+    if (picked.length === 0) take(done, size);
+    else take(done.filter(w => st(w.id).box < MAX_BOX), 1);
   }
 
   return shuffle(picked, rng).map(w => {
