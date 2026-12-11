@@ -58,7 +58,7 @@ export async function solveCurrent(page, { wrong = false } = {}) {
   switch (mode) {
     case 1:
       await tap(page.locator('.flip-inner'));
-      await tap(page.getByRole('button', { name: 'הבנתי, ממשיכים' }));
+      await tap(page.locator('.learn-next'));
       break;
     case 2: {
       const ids = await page.locator('.pair-item.draggable').evaluateAll(els => els.map(e => e.dataset.id));
@@ -113,7 +113,8 @@ export async function playRound(page, { wrongEvery = 0, max = 80 } = {}) {
     if (await page.locator('.flip-inner, .opt:not([disabled]), .pair-item.draggable, .word-chip.draggable, .tile-w').first().isVisible().catch(() => false)) {
         const before = await page.evaluate(() => JSON.stringify(window.__pq.current));
       const mode = await solveCurrent(page, { wrong: wrongEvery > 0 && n % wrongEvery === 0 });
-      if (mode === 1) await page.waitForFunction(b => JSON.stringify(window.__pq.current) !== b, before).catch(() => {});
+      // כרטיס חוזר יכול להיות המסך האחרון בסבב: מחכים לפריט אחר או למסך הסיכום
+      if (mode === 1) await page.waitForFunction(b => JSON.stringify(window.__pq.current) !== b || !document.querySelector('.flip-inner'), before, { timeout: 5000 }).catch(() => {});
       else await continueFeedback(page, mode);
     } else await page.waitForTimeout(200);
   }

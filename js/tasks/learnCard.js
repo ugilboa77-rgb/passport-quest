@@ -7,7 +7,10 @@ const POS = { n: 'שם עצם', v: 'פועל', adj: 'תואר', adv: 'תואר �
 export function render(container, item, ctx) {
   const w = ctx.byId[item.wordId];
   return new Promise(resolve => {
-    container.append(h('p', { class: 'task-kind' }, item.relearn ? 'בואו נחזור על המילה' : 'מילה חדשה – הקישו על הכרטיס כדי להפוך אותו'));
+    const kind = item.relearn ? 'בואו נחזור על המילה'
+      : item.of ? `מילה חדשה ${item.n} מתוך ${item.of} – הקישו על הכרטיס`
+      : 'מילה חדשה – הקישו על הכרטיס כדי להפוך אותו';
+    container.append(h('p', { class: 'task-kind' }, kind));
     const front = h('div', { class: 'face front' },
       w.golden ? h('span', { class: 'golden' }, '⭐ מילת זהב') : null,
       h('div', { class: 'big-word' }, en(w.label)),
@@ -22,7 +25,9 @@ export function render(container, item, ctx) {
       w.altMeaning ? h('p', { class: 'alt' }, `משמעות נוספת: ${w.altMeaning.he} – `, en(w.altMeaning.en)) : null);
     const inner = h('div', { class: 'flip-inner', role: 'button', tabindex: '0', 'aria-label': `כרטיס המילה ${w.en}. הקישו כדי להפוך` }, front, back);
     const flip = h('div', { class: 'flip' }, inner);
-    const next = h('button', { type: 'button', class: 'btn block' }, 'הבנתי, ממשיכים');
+    // במנת כרטיסים: "הבא", ובכרטיס האחרון "מתחילים לתרגל"
+    const label = item.of && !item.relearn ? (item.n < item.of ? 'הבא' : 'מתחילים לתרגל') : 'הבנתי, ממשיכים';
+    const next = h('button', { type: 'button', class: 'btn block learn-next' }, label);
     next.hidden = true;
     const toggle = () => { flip.classList.toggle('flipped'); next.hidden = false; };
     inner.addEventListener('click', e => { if (!e.target.closest('.audio-btn')) toggle(); });

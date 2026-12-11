@@ -2,7 +2,7 @@
 import { h, en, toast, mixed } from './dom.js';
 import { TASKS } from '../tasks/index.js';
 import { showFeedback } from './feedback.js';
-import { Round, MODE, MAX_REQUEUE, buildRound, isMastered, shuffle } from '../srs.js';
+import { Round, MODE, buildRound, isMastered, shuffle } from '../srs.js';
 import * as S from '../state.js';
 
 const BOSS = {
@@ -33,8 +33,7 @@ function playScreen(app) {
 
 /** מריץ סבב. מחזיר את התוצאות, או null אם יצאו באמצע. */
 export async function runRound(app, items, { boss = false, grammarFloor = null } = {}) {
-  const round = new Round(items);
-  if (boss) round.requeued = MAX_REQUEUE; // בבוס אין החזרות; פריטים שגויים חוזרים לתרגול הרגיל
+  const round = new Round(items, { boss }); // בבוס אין החזרות; פריטים שגויים חוזרים לתרגול הרגיל
   const ui = playScreen(app);
   const t0 = Date.now();
   let quit = false;
@@ -42,12 +41,31 @@ export async function runRound(app, items, { boss = false, grammarFloor = null }
   const shownHelp = new Set();
   const session = { newWords: new Set(), practiced: new Set(), grammar: 0 };
 
+  const showCard = async (item, w) => {
+    ui.task.replaceChildren();
+    ui.task.classList.remove('has-feedback');
+    app.current = { item: { ...item, mode: MODE.LEARN }, word: w };
+    await TASKS[MODE.LEARN].render(ui.task, item, app.ctx());
+    if (quit) return;
+    S.markLearned(app.state, w.id);
+    app.save(); // QA-21: רענון מיד אחרי כרטיס לימוד לא מאבד אותו
+  };
+
   while (!round.finished && !quit) {
     const item = round.next();
     const p = round.progress;
     ui.setProgress(p.done, p.total);
     ui.task.replaceChildren();
     ui.task.classList.remove('has-feedback');
+    // כרטיסי המנה החדשה: ברצף, לפני התרגול
+    if (item.card) {
+      const w = app.byId[item.wordId];
+      await showCard(item, w);
+      if (quit) break;
+      session.newWords.add(w.id);
+      round.answer();
+      continue;
+    }
     let result;
     if (item.grammar) {
       const g = app.gById[item.id];
@@ -66,15 +84,7 @@ export async function runRound(app, items, { boss = false, grammarFloor = null }
       session.grammar++;
     } else {
       const w = app.byId[item.wordId];
-      if (item.isNew || item.relearn) {
-        app.current = { item: { ...item, mode: MODE.LEARN }, word: w };
-        await TASKS[MODE.LEARN].render(ui.task, item, app.ctx());
-        if (quit) break;
-        if (item.isNew) session.newWords.add(w.id);
-        S.markLearned(app.state, w.id);
-        app.save(); // QA-21: רענון מיד אחרי כרטיס לימוד לא מאבד אותו
-        ui.task.replaceChildren();
-      }
+      if (!app.state.words[w.id]?.seen) S.markLearned(app.state, w.id);
       let mode = item.mode;
       if (mode === MODE.LISTEN && !app.tts.available()) mode = MODE.EN_HE;
       if (mode === MODE.FAMILY && !w.familyQuiz) mode = MODE.CLOZE;
@@ -82,14 +92,20 @@ export async function runRound(app, items, { boss = false, grammarFloor = null }
       app.current = { item: { ...item, mode }, word: w };
       result = await TASKS[mode].render(ui.task, { ...item, mode }, app.ctx());
       if (quit) break;
-      const r = S.recordWordAnswer(app.state, w.id, mode, result.correct);
+      // מילה שהכרטיס שלה הוצג בסבב הזה לא עוברת את תא 2 (שליטה רק בסבב מאוחר יותר)
+      const r = S.recordWordAnswer(app.state, w.id, mode, result.correct, Date.now(), { maxBox: round.maxBoxFor(w.id) });
       session.practiced.add(w.id);
       if (!before && r.mastered) toast(`⭐ ${w.en} בשליטה!`);
     }
     app.save();
     if (!result.skipFeedback) await showFeedback(ui.task, result, app);
     if (quit) break;
-    round.answer(result.correct);
+    const out = round.answer(result.correct);
+    // טעות במילה: מציגים שוב את הכרטיס, והמילה חוזרת לתור בעוד 3–5 פריטים
+    if (out.relearn) {
+      await showCard({ wordId: out.wordId, relearn: true }, app.byId[out.wordId]);
+      if (quit) break;
+    }
     // פריט דקדוק דומה: אותה קומה ואותו סוג, פריט אחר
     if (item.grammar && !result.correct) {
       const retry = round.queue.find(q => q.retry && q.id === item.id);

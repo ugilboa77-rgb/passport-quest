@@ -44,13 +44,15 @@ test('family mode only for words with familyQuiz; listen only with audio', () =>
   }
 });
 
-test('buildRound: unique words, introduces new words, size bounded', () => {
+test('buildRound: a batch of new-word cards first, then one question per word', () => {
   const state = S.newState();
   const dw = S.districtWords(words, 'money');
   const r = buildRound(dw, state.words, { size: 8, rng: seededRng(1) });
-  assert.ok(r.length <= 8 && r.length > 0);
-  assert.equal(new Set(r.map(i => i.wordId)).size, r.length);
-  assert.ok(r.some(i => i.isNew));
+  const cards = r.filter(i => i.card), qs = r.filter(i => !i.card);
+  assert.equal(cards.length, 5);
+  assert.ok(r.slice(0, 5).every(i => i.card), 'cards come first');
+  assert.equal(new Set(qs.map(i => i.wordId)).size, qs.length);
+  assert.deepEqual(new Set(qs.filter(i => i.isNew).map(i => i.wordId)), new Set(cards.map(i => i.wordId)));
 });
 
 test('Round: wrong answers requeue a similar item but the round always ends', () => {
@@ -131,9 +133,9 @@ function simulate(answerFn, { maxRounds = 3000, seed = 7 } = {}) {
     let guard = 0;
     while (!round.finished) {
       const it = round.next();
-      if (it.isNew) S.markLearned(s, it.wordId, now++);
+      if (it.card) { S.markLearned(s, it.wordId, now++); round.answer(); continue; }
       const ok = answerFn('w');
-      S.recordWordAnswer(s, it.wordId, it.mode, ok, now++);
+      S.recordWordAnswer(s, it.wordId, it.mode, ok, now++, { maxBox: round.maxBoxFor(it.wordId) });
       round.answer(ok);
       assert.ok(++guard < 50, 'round did not end');
     }

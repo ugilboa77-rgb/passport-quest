@@ -112,24 +112,62 @@ test.describe('QA', () => {
     await expect(page.locator('.feedback')).toBeVisible();
   });
 
-  test('a mistake in a real round brings back a similar item (re-learn card + other direction)', async ({ page }) => {
+  test('a mistake shows the word card again, and the word returns 3–5 items later in another task type', async ({ page }) => {
     await withState(page, baseState({ words: Object.fromEntries(ids('money').map(id => [id, { box: 2, modes: [3], seen: true, lastSeen: 1, wrong: 0, resets: 0 }])) }), '#/district/money');
     await page.getByRole('button', { name: /סבב תרגול/ }).click();
     await page.waitForFunction(() => window.__pq?.current?.item);
     const first = await page.evaluate(() => window.__pq.current);
-    const totalBefore = await page.locator('.progress-count').textContent();
     await continueFeedback(page, await solveCurrent(page, { wrong: true }));
-    await expect(page.locator('.progress-count')).not.toHaveText(totalBefore);
-    // תוך שני פריטים מופיע שוב כרטיס "בואו נחזור על המילה" לאותה מילה
-    let found = false;
-    for (let i = 0; i < 4 && !found; i++) {
-      await page.waitForFunction(() => window.__pq?.current?.item);
+    // מיד אחרי המשוב: כרטיס המילה שוב
+    await page.waitForFunction(id => window.__pq.current?.item?.mode === 1 && window.__pq.current.word.id === id, first.word.id);
+    await expect(page.getByText('בואו נחזור על המילה')).toBeVisible();
+    await solveCurrent(page);
+    let k = 0, found = null;
+    while (k < 7 && !found) {
+      await page.waitForFunction(() => window.__pq?.current?.item?.mode !== 1);
       const cur = await page.evaluate(() => window.__pq.current);
-      if (cur.word.id === first.word.id && cur.item.retry) { found = true; break; }
+      if (cur.word.id === first.word.id) { found = cur; break; }
+      k++;
       await continueFeedback(page, await solveCurrent(page));
     }
-    expect(found, 'similar item did not return').toBe(true);
-    await expect(page.getByText('בואו נחזור על המילה')).toBeVisible();
+    expect(found, 'word did not return').toBeTruthy();
+    expect(k, 'returned too early or too late').toBeGreaterThanOrEqual(3);
+    expect(k).toBeLessThanOrEqual(5);
+    expect(found.item.mode).not.toBe(first.item.mode);
+  });
+
+  test('new words: a batch of cards with "הבא" first, and no question right after its card', async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 640 });
+    await withState(page, baseState(), '#/district/money');
+    await page.getByRole('button', { name: /סבב תרגול/ }).click();
+    const seq = [];
+    for (let i = 0; i < 40; i++) {
+      await page.waitForFunction(() => window.__pq?.current?.item || document.querySelector('h2'));
+      if (await page.getByRole('heading', { name: /נכונות/ }).isVisible().catch(() => false)) break;
+      const cur = await page.evaluate(() => window.__pq.current);
+      if (cur.item.mode === 1) {
+        seq.push({ t: 'card', id: cur.word.id });
+        if (seq.length === 1) await expect(page.getByText(/מילה חדשה 1 מתוך 5/)).toBeVisible();
+        await page.locator('.flip-inner').click();
+        const label = (await page.locator('.learn-next').textContent()).trim();
+        expect(label).toBe(seq.filter(x => x.t === 'card').length < 5 ? 'הבא' : 'מתחילים לתרגל');
+        await page.locator('.learn-next').click();
+        await page.waitForFunction(b => JSON.stringify(window.__pq.current) !== b, JSON.stringify(cur));
+      } else {
+        seq.push({ t: 'q', id: cur.word.id });
+        await continueFeedback(page, await solveCurrent(page));
+      }
+    }
+    expect(seq.slice(0, 5).every(x => x.t === 'card')).toBe(true);
+    expect(seq.slice(5).every(x => x.t === 'q')).toBe(true);
+    seq.forEach((x, i) => {
+      if (x.t !== 'q') return;
+      const c = seq.findIndex(y => y.t === 'card' && y.id === x.id);
+      if (c >= 0) expect(i - c - 1, `${x.id} asked right after its card`).toBeGreaterThanOrEqual(2);
+    });
+    // מילים חדשות שנענו נכון בסבב של הכרטיס לא עוברות את תא 2
+    const boxes = await page.evaluate(ids => ids.map(id => window.__pq.state.words[id].box), seq.slice(0, 5).map(x => x.id));
+    expect(Math.max(...boxes)).toBeLessThanOrEqual(2);
   });
 
   test('locks: districts, floors, boss and journal do not open early; stamp needs 80%', async ({ page }, info) => {

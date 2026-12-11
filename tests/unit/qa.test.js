@@ -42,11 +42,11 @@ function simulate(answerFn, { maxRounds = 4000, seed = 11 } = {}) {
     let guard = 0;
     while (!round.finished) {
       const it = round.next();
-      if (it.isNew) S.markLearned(s, it.wordId, now++);
+      if (it.card) { S.markLearned(s, it.wordId, now++); round.answer(); continue; }
       const ok = answerFn();
       (seenModes[it.wordId] ||= new Set()).add(it.mode);
       appearances[it.wordId] = (appearances[it.wordId] || 0) + 1;
-      S.recordWordAnswer(s, it.wordId, it.mode, ok, now++);
+      S.recordWordAnswer(s, it.wordId, it.mode, ok, now++, { maxBox: round.maxBoxFor(it.wordId) });
       round.answer(ok);
       assert.ok(++guard < 50, 'round did not end');
     }

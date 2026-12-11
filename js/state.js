@@ -151,8 +151,8 @@ export function isGameComplete(state, words) {
 }
 
 // ---------- עדכונים ----------
-export function recordWordAnswer(state, wordId, mode, correct, now = Date.now()) {
-  return applyAnswer(wordState(state, wordId), mode, correct, now);
+export function recordWordAnswer(state, wordId, mode, correct, now = Date.now(), opts = {}) {
+  return applyAnswer(wordState(state, wordId), mode, correct, now, opts);
 }
 export function markLearned(state, wordId, now = Date.now()) {
   const ws = wordState(state, wordId);
