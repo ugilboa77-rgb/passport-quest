@@ -1,0 +1,1944 @@
+{
+ "floors": [
+  {
+   "floor": 1,
+   "titleHe": "המבנה: have/has + V3",
+   "titleEn": "Present Perfect",
+   "hint": "מי עשה? ← have/has ← V3"
+  },
+  {
+   "floor": 2,
+   "titleHe": "V3 לא סדירים",
+   "titleEn": "Irregular verbs",
+   "hint": "משפחות: bring–brought, catch–caught, seek–sought"
+  },
+  {
+   "floor": 3,
+   "titleHe": "שלילה, שאלה, ever/never",
+   "titleEn": "Negatives & questions",
+   "hint": "haven't / hasn't · Have you ever…?"
+  },
+  {
+   "floor": 4,
+   "titleHe": "for/since, just/already/yet",
+   "titleEn": "Time words",
+   "hint": "for + משך · since + נקודת זמן"
+  },
+  {
+   "floor": 5,
+   "titleHe": "Present Perfect מול Past Simple",
+   "titleEn": "Tense detective",
+   "hint": "זמן מוגדר בעבר ← Past Simple"
+  }
+ ],
+ "lessons": {
+  "1": [
+   {
+    "titleHe": "מה זה Present Perfect?",
+    "textHe": "מדברים על משהו שקרה בעבר, אבל חשוב עכשיו. לא אומרים מתי בדיוק.",
+    "examples": [
+     "I have lost my wallet."
+    ],
+    "timeline": "pp"
+   },
+   {
+    "titleHe": "הנוסחה",
+    "textHe": "מי? + have/has + V3 (הצורה השלישית של הפועל).",
+    "examples": [
+     "She has wrapped the package."
+    ]
+   },
+   {
+    "titleHe": "have או has?",
+    "textHe": "I / you / we / they ← have. ‏he / she / it ← has.",
+    "examples": [
+     "We have paid.",
+     "He has paid."
+    ]
+   },
+   {
+    "titleHe": "V3 של פעלים סדירים",
+    "textHe": "מוסיפים ed. שימו לב לכתיב: wrap → wrapped, apply → applied, face → faced.",
+    "examples": [
+     "I have applied for a job."
+    ]
+   }
+  ],
+  "2": [
+   {
+    "titleHe": "פעלים לא סדירים",
+    "textHe": "לחלק מהפעלים יש V3 מיוחד שצריך לזכור.",
+    "examples": [
+     "seek → sought",
+     "keep → kept"
+    ]
+   },
+   {
+    "titleHe": "משפחת ought",
+    "textHe": "bring → brought, buy → bought, seek → sought, catch → caught.",
+    "examples": [
+     "This dog has brought us happiness."
+    ]
+   },
+   {
+    "titleHe": "משפחת -en / -n",
+    "textHe": "see → seen, do → done, be → been.",
+    "examples": [
+     "I have done my best."
+    ]
+   },
+   {
+    "titleHe": "אותה צורה ב-V2 וב-V3",
+    "textHe": "keep – kept – kept, lose – lost – lost, pay – paid – paid.",
+    "examples": [
+     "We have kept in touch."
+    ]
+   }
+  ],
+  "3": [
+   {
+    "titleHe": "שלילה",
+    "textHe": "מוסיפים not: have not = haven't, has not = hasn't.",
+    "examples": [
+     "We haven't received the payment."
+    ]
+   },
+   {
+    "titleHe": "שאלה",
+    "textHe": "have/has עוברים להתחלה: Have you…? Has she…?",
+    "examples": [
+     "Has he applied for the job?"
+    ]
+   },
+   {
+    "titleHe": "ever – אי פעם",
+    "textHe": "בשאלות על ניסיון חיים: Have you ever…?",
+    "examples": [
+     "Have you ever lost your wallet?"
+    ],
+    "timeline": "ever"
+   },
+   {
+    "titleHe": "never – אף פעם",
+    "textHe": "never כבר שלילי, אז לא מוסיפים not.",
+    "examples": [
+     "I have never seen the sights of Rome."
+    ]
+   }
+  ],
+  "4": [
+   {
+    "titleHe": "for – משך זמן",
+    "textHe": "for three years, for a week, for a long time.",
+    "examples": [
+     "She has been a vegetarian for three years."
+    ],
+    "timeline": "for"
+   },
+   {
+    "titleHe": "since – נקודת התחלה",
+    "textHe": "since 2023, since Monday, since last summer. ‏since היא מילת זהב מהרשימה!",
+    "examples": [
+     "They have kept in touch since 2023."
+    ],
+    "timeline": "since"
+   },
+   {
+    "titleHe": "just / already",
+    "textHe": "just = הרגע. already = כבר. שתיהן באות בין have/has ל-V3.",
+    "examples": [
+     "I have just paid.",
+     "I have already paid."
+    ]
+   },
+   {
+    "titleHe": "yet",
+    "textHe": "yet בא בסוף משפט שלילה (עוד לא) או שאלה (כבר?).",
+    "examples": [
+     "We haven't paid yet.",
+     "Have you paid yet?"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "titleHe": "שני זמנים, שני תפקידים",
+    "textHe": "Past Simple: זמן מוגדר שנגמר. Present Perfect: בלי זמן מוגדר, או עד עכשיו.",
+    "examples": [
+     "I paid the tax the other day.",
+     "I have already paid the tax."
+    ],
+    "timeline": "vs"
+   },
+   {
+    "titleHe": "רמזים ל-Past Simple",
+    "textHe": "yesterday, last week, ago, in 2020, the other day (מילת זהב!).",
+    "examples": [
+     "I met him the other day."
+    ]
+   },
+   {
+    "titleHe": "רמזים ל-Present Perfect",
+    "textHe": "ever, never, just, already, yet, for, since.",
+    "examples": [
+     "Have you ever met him?"
+    ]
+   },
+   {
+    "titleHe": "experience",
+    "textHe": "Present Perfect מספר על experience – ניסיון חיים. גם זו מילת זהב.",
+    "examples": [
+     "Have you had any experience with animals?"
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "g1-001",
+   "floor": 1,
+   "type": 10,
+   "prompt": "She ___ wrapped the package.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "explainHe": "he / she / it ושם של אדם או דבר אחד מקבלים has.",
+   "wordIds": [
+    "wrap",
+    "package"
+   ]
+  },
+  {
+   "id": "g1-002",
+   "floor": 1,
+   "type": 10,
+   "prompt": "We ___ planned a budget for the trip.",
+   "options": [
+    "have",
+    "has"
+   ],
+   "explainHe": "I / you / we / they ורבים מקבלים have.",
+   "wordIds": [
+    "budget"
+   ]
+  },
+  {
+   "id": "g1-003",
+   "floor": 1,
+   "type": 10,
+   "prompt": "The vet ___ treated the cat.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "explainHe": "The vet הוא אדם אחד, כמו he/she, ולכן has.",
+   "wordIds": [
+    "treat"
+   ]
+  },
+  {
+   "id": "g1-004",
+   "floor": 1,
+   "type": 10,
+   "prompt": "My parents ___ approved of my plan.",
+   "options": [
+    "have",
+    "has"
+   ],
+   "explainHe": "My parents הם רבים, כמו they, ולכן have.",
+   "wordIds": [
+    "approve-of"
+   ]
+  },
+  {
+   "id": "g1-005",
+   "floor": 1,
+   "type": 10,
+   "prompt": "I ___ lost my wallet.",
+   "options": [
+    "have",
+    "has"
+   ],
+   "explainHe": "עם I תמיד משתמשים ב-have.",
+   "wordIds": [
+    "wallet"
+   ]
+  },
+  {
+   "id": "g1-006",
+   "floor": 1,
+   "type": 10,
+   "prompt": "The economy ___ improved.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "explainHe": "The economy הוא דבר אחד, כמו it, ולכן has.",
+   "wordIds": [
+    "economy"
+   ]
+  },
+  {
+   "id": "g1-007",
+   "floor": 1,
+   "type": 10,
+   "prompt": "They ___ found cheap accommodations.",
+   "options": [
+    "have",
+    "has"
+   ],
+   "explainHe": "I / you / we / they ורבים מקבלים have.",
+   "wordIds": [
+    "accommodations"
+   ]
+  },
+  {
+   "id": "g1-008",
+   "floor": 1,
+   "type": 10,
+   "prompt": "Dana ___ represented our class.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "explainHe": "Dana היא אדם אחד, כמו she, ולכן has.",
+   "wordIds": [
+    "represent"
+   ]
+  },
+  {
+   "id": "g1-009",
+   "floor": 1,
+   "type": 11,
+   "prompt": "wrap",
+   "sentence": "She has ___ the gift.",
+   "options": [
+    "wrapped",
+    "wraped",
+    "wrapt"
+   ],
+   "explainHe": "פועל שנגמר בעיצור אחרי תנועה קצרה מכפיל את העיצור: wrap → wrapped.",
+   "wordIds": [
+    "wrap"
+   ]
+  },
+  {
+   "id": "g1-010",
+   "floor": 1,
+   "type": 11,
+   "prompt": "contribute",
+   "sentence": "Many people have ___ money.",
+   "options": [
+    "contributed",
+    "contributeed",
+    "contribute"
+   ],
+   "explainHe": "פועל שנגמר ב-e שקטה מוסיף רק d: contribute → contributed.",
+   "wordIds": [
+    "contribute"
+   ]
+  },
+  {
+   "id": "g1-011",
+   "floor": 1,
+   "type": 11,
+   "prompt": "commit",
+   "sentence": "She has ___ to the project.",
+   "options": [
+    "committed",
+    "commited",
+    "committen"
+   ],
+   "explainHe": "commit מכפיל את ה-t לפני ed: committed.",
+   "wordIds": [
+    "commit"
+   ]
+  },
+  {
+   "id": "g1-012",
+   "floor": 1,
+   "type": 11,
+   "prompt": "apply",
+   "sentence": "I have ___ for a job.",
+   "options": [
+    "applied",
+    "applyed",
+    "appled"
+   ],
+   "explainHe": "y אחרי עיצור הופכת ל-i לפני ed: apply → applied.",
+   "wordIds": [
+    "apply"
+   ]
+  },
+  {
+   "id": "g1-013",
+   "floor": 1,
+   "type": 11,
+   "prompt": "face",
+   "sentence": "He has ___ a big problem.",
+   "options": [
+    "faced",
+    "faceed",
+    "facen"
+   ],
+   "explainHe": "e שקטה בסוף: מוסיפים רק d: face → faced.",
+   "wordIds": [
+    "face"
+   ]
+  },
+  {
+   "id": "g1-014",
+   "floor": 1,
+   "type": 11,
+   "prompt": "estimate",
+   "sentence": "They have ___ the cost.",
+   "options": [
+    "estimated",
+    "estimatted",
+    "estimateed"
+   ],
+   "explainHe": "e שקטה בסוף: מוסיפים רק d: estimate → estimated.",
+   "wordIds": [
+    "estimate"
+   ]
+  },
+  {
+   "id": "g1-015",
+   "floor": 1,
+   "type": 12,
+   "tiles": [
+    "She",
+    "has",
+    "wrapped",
+    "the package."
+   ],
+   "promptHe": "היא עטפה את החבילה.",
+   "explainHe": "הסדר הוא: מי? ← have/has ← V3 ← שאר המשפט.",
+   "wordIds": [
+    "wrap",
+    "package"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g1-016",
+   "floor": 1,
+   "type": 12,
+   "tiles": [
+    "We",
+    "have",
+    "paid",
+    "the tax."
+   ],
+   "promptHe": "שילמנו את המס.",
+   "explainHe": "הסדר הוא: מי? ← have/has ← V3 ← שאר המשפט.",
+   "wordIds": [
+    "tax"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g1-017",
+   "floor": 1,
+   "type": 12,
+   "tiles": [
+    "He",
+    "has",
+    "left",
+    "a tip."
+   ],
+   "promptHe": "הוא השאיר טיפ.",
+   "explainHe": "הסדר הוא: מי? ← have/has ← V3 ← שאר המשפט.",
+   "wordIds": [
+    "tip"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g1-018",
+   "floor": 1,
+   "type": 12,
+   "tiles": [
+    "They",
+    "have",
+    "visited",
+    "the sights."
+   ],
+   "promptHe": "הם ביקרו באתרי התיירות.",
+   "explainHe": "הסדר הוא: מי? ← have/has ← V3 ← שאר המשפט.",
+   "wordIds": [
+    "the-sights"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g1-019",
+   "floor": 1,
+   "type": 12,
+   "tiles": [
+    "I",
+    "have",
+    "changed",
+    "my plans."
+   ],
+   "promptHe": "שיניתי את התוכניות שלי.",
+   "explainHe": "הסדר הוא: מי? ← have/has ← V3 ← שאר המשפט.",
+   "wordIds": [
+    "change"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g1-020",
+   "floor": 1,
+   "type": 12,
+   "tiles": [
+    "The vet",
+    "has",
+    "put",
+    "a bandage",
+    "on the dog."
+   ],
+   "promptHe": "הווטרינר שם תחבושת על הכלב.",
+   "explainHe": "הסדר הוא: מי? ← have/has ← V3 ← שאר המשפט.",
+   "wordIds": [
+    "bandage"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g2-021",
+   "floor": 2,
+   "type": 11,
+   "prompt": "seek",
+   "sentence": "We have ___ help for the dog.",
+   "options": [
+    "sought",
+    "seeked",
+    "seeken"
+   ],
+   "explainHe": "seek הוא פועל לא סדיר: seek – sought – sought.",
+   "wordIds": [
+    "seek"
+   ]
+  },
+  {
+   "id": "g2-022",
+   "floor": 2,
+   "type": 11,
+   "prompt": "bring",
+   "sentence": "This dog has ___ us happiness.",
+   "options": [
+    "brought",
+    "bringed",
+    "brang"
+   ],
+   "explainHe": "bring – brought – brought. שימו לב: אותה משפחה כמו catch – caught.",
+   "wordIds": [
+    "bring-someone-happiness"
+   ]
+  },
+  {
+   "id": "g2-023",
+   "floor": 2,
+   "type": 11,
+   "prompt": "catch",
+   "sentence": "The poster has ___ my attention.",
+   "options": [
+    "caught",
+    "catched",
+    "catchen"
+   ],
+   "explainHe": "פועל לא סדיר: catch – caught – caught.",
+   "wordIds": [
+    "catch-someone-s-attention"
+   ]
+  },
+  {
+   "id": "g2-024",
+   "floor": 2,
+   "type": 11,
+   "prompt": "do",
+   "sentence": "I have ___ my best.",
+   "options": [
+    "done",
+    "did",
+    "doed"
+   ],
+   "explainHe": "do – did – done. ב-Present Perfect משתמשים ב-V3: done.",
+   "wordIds": [
+    "do-one-s-best"
+   ]
+  },
+  {
+   "id": "g2-025",
+   "floor": 2,
+   "type": 11,
+   "prompt": "keep",
+   "sentence": "We have ___ in touch.",
+   "options": [
+    "kept",
+    "keeped",
+    "kepted"
+   ],
+   "explainHe": "פועל לא סדיר: keep – kept – kept.",
+   "wordIds": [
+    "keep-in-touch"
+   ]
+  },
+  {
+   "id": "g2-026",
+   "floor": 2,
+   "type": 11,
+   "prompt": "be",
+   "sentence": "She has ___ a vegetarian since 2022.",
+   "options": [
+    "been",
+    "was",
+    "be"
+   ],
+   "explainHe": "פועל לא סדיר: be – was/were – been.",
+   "wordIds": [
+    "vegetarian",
+    "since"
+   ]
+  },
+  {
+   "id": "g2-027",
+   "floor": 2,
+   "type": 11,
+   "prompt": "spend",
+   "sentence": "She has ___ all her savings.",
+   "options": [
+    "spent",
+    "spended",
+    "spand"
+   ],
+   "explainHe": "פועל לא סדיר: spend – spent – spent.",
+   "wordIds": [
+    "savings"
+   ]
+  },
+  {
+   "id": "g2-028",
+   "floor": 2,
+   "type": 11,
+   "prompt": "lose",
+   "sentence": "I have ___ my wallet.",
+   "options": [
+    "lost",
+    "losed",
+    "losen"
+   ],
+   "explainHe": "פועל לא סדיר: lose – lost – lost.",
+   "wordIds": [
+    "wallet"
+   ]
+  },
+  {
+   "id": "g2-029",
+   "floor": 2,
+   "type": 11,
+   "prompt": "see",
+   "sentence": "Have you ___ the new comedy?",
+   "options": [
+    "seen",
+    "saw",
+    "seed"
+   ],
+   "explainHe": "see – saw – seen. ב-Present Perfect: seen.",
+   "wordIds": [
+    "comedy"
+   ]
+  },
+  {
+   "id": "g2-030",
+   "floor": 2,
+   "type": 11,
+   "prompt": "find",
+   "sentence": "We have ___ a cheap café.",
+   "options": [
+    "found",
+    "finded",
+    "fand"
+   ],
+   "explainHe": "פועל לא סדיר: find – found – found.",
+   "wordIds": [
+    "caf"
+   ]
+  },
+  {
+   "id": "g2-031",
+   "floor": 2,
+   "type": 11,
+   "prompt": "pay",
+   "sentence": "I have already ___ the tax.",
+   "options": [
+    "paid",
+    "payed",
+    "payd"
+   ],
+   "explainHe": "pay – paid – paid (לא payed).",
+   "wordIds": [
+    "tax"
+   ]
+  },
+  {
+   "id": "g2-032",
+   "floor": 2,
+   "type": 11,
+   "prompt": "get",
+   "sentence": "He has just ___ his driver's license.",
+   "options": [
+    "got",
+    "getted",
+    "gat"
+   ],
+   "explainHe": "get – got – got (באנגלית אמריקאית גם gotten).",
+   "wordIds": [
+    "driver-s-license"
+   ]
+  },
+  {
+   "id": "g2-033",
+   "floor": 2,
+   "type": 11,
+   "prompt": "make",
+   "sentence": "She has ___ a big contribution.",
+   "options": [
+    "made",
+    "maked",
+    "maden"
+   ],
+   "explainHe": "פועל לא סדיר: make – made – made.",
+   "wordIds": [
+    "contribution"
+   ]
+  },
+  {
+   "id": "g2-034",
+   "floor": 2,
+   "type": 11,
+   "prompt": "buy",
+   "sentence": "They have ___ a new vehicle.",
+   "options": [
+    "bought",
+    "buyed",
+    "baught"
+   ],
+   "explainHe": "buy – bought – bought. משפחת ought: bring, buy, seek.",
+   "wordIds": [
+    "vehicle"
+   ]
+  },
+  {
+   "id": "g2-035",
+   "floor": 2,
+   "type": 12,
+   "tiles": [
+    "We",
+    "have",
+    "sought",
+    "help."
+   ],
+   "promptHe": "ביקשנו עזרה.",
+   "explainHe": "have/has ואחריו צורת V3 של הפועל, גם כשהיא לא סדירה.",
+   "wordIds": [
+    "seek"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g2-036",
+   "floor": 2,
+   "type": 12,
+   "tiles": [
+    "This dog",
+    "has",
+    "brought",
+    "us",
+    "happiness."
+   ],
+   "promptHe": "הכלב הזה השמיח אותנו.",
+   "explainHe": "have/has ואחריו צורת V3 של הפועל, גם כשהיא לא סדירה.",
+   "wordIds": [
+    "bring-someone-happiness"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g2-037",
+   "floor": 2,
+   "type": 12,
+   "tiles": [
+    "The poster",
+    "has",
+    "caught",
+    "my attention."
+   ],
+   "promptHe": "הפוסטר משך את תשומת ליבי.",
+   "explainHe": "have/has ואחריו צורת V3 של הפועל, גם כשהיא לא סדירה.",
+   "wordIds": [
+    "catch-someone-s-attention"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g2-038",
+   "floor": 2,
+   "type": 12,
+   "tiles": [
+    "I",
+    "have",
+    "done",
+    "my best."
+   ],
+   "promptHe": "עשיתי כמיטב יכולתי.",
+   "explainHe": "have/has ואחריו צורת V3 של הפועל, גם כשהיא לא סדירה.",
+   "wordIds": [
+    "do-one-s-best"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g2-039",
+   "floor": 2,
+   "type": 12,
+   "tiles": [
+    "They",
+    "have",
+    "kept",
+    "in touch."
+   ],
+   "promptHe": "הם שמרו על קשר.",
+   "explainHe": "have/has ואחריו צורת V3 של הפועל, גם כשהיא לא סדירה.",
+   "wordIds": [
+    "keep-in-touch"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g2-040",
+   "floor": 2,
+   "type": 12,
+   "tiles": [
+    "A stranger",
+    "has",
+    "spoken",
+    "to me."
+   ],
+   "promptHe": "אדם זר דיבר איתי.",
+   "explainHe": "have/has ואחריו צורת V3 של הפועל, גם כשהיא לא סדירה.",
+   "wordIds": [
+    "stranger"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g3-041",
+   "floor": 3,
+   "type": 10,
+   "prompt": "We ___ received the payment yet.",
+   "options": [
+    "haven't",
+    "hasn't"
+   ],
+   "explainHe": "We הם רבים, ולכן השלילה היא haven't.",
+   "wordIds": [
+    "payment"
+   ]
+  },
+  {
+   "id": "g3-042",
+   "floor": 3,
+   "type": 10,
+   "prompt": "She ___ visited Money Market yet.",
+   "options": [
+    "hasn't",
+    "haven't"
+   ],
+   "explainHe": "She מקבלת has, ולכן השלילה היא hasn't.",
+   "wordIds": []
+  },
+  {
+   "id": "g3-043",
+   "floor": 3,
+   "type": 10,
+   "prompt": "___ you ever lost your wallet?",
+   "options": [
+    "Have",
+    "Has"
+   ],
+   "explainHe": "בשאלה have/has עוברים להתחלה. עם you: Have.",
+   "wordIds": [
+    "wallet"
+   ]
+  },
+  {
+   "id": "g3-044",
+   "floor": 3,
+   "type": 10,
+   "prompt": "___ he ever applied for a job?",
+   "options": [
+    "Has",
+    "Have"
+   ],
+   "explainHe": "בשאלה has עובר להתחלה. עם he: Has.",
+   "wordIds": [
+    "apply"
+   ]
+  },
+  {
+   "id": "g3-045",
+   "floor": 3,
+   "type": 10,
+   "prompt": "I ___ had much leisure time.",
+   "options": [
+    "haven't",
+    "hasn't"
+   ],
+   "explainHe": "עם I השלילה היא haven't.",
+   "wordIds": [
+    "leisure"
+   ]
+  },
+  {
+   "id": "g3-046",
+   "floor": 3,
+   "type": 10,
+   "prompt": "___ the organizer thanked the volunteers?",
+   "options": [
+    "Has",
+    "Have"
+   ],
+   "explainHe": "The organizer הוא אדם אחד, ולכן Has.",
+   "wordIds": [
+    "organizer"
+   ]
+  },
+  {
+   "id": "g3-047",
+   "floor": 3,
+   "type": 13,
+   "prompt": "Have you ___ seen the sights of London?",
+   "options": [
+    "ever",
+    "never"
+   ],
+   "explainHe": "בשאלה \"האם אי פעם\" משתמשים ב-ever.",
+   "wordIds": [
+    "the-sights"
+   ]
+  },
+  {
+   "id": "g3-048",
+   "floor": 3,
+   "type": 13,
+   "prompt": "I have ___ used a foreign currency. This is my first time!",
+   "options": [
+    "never",
+    "ever"
+   ],
+   "explainHe": "never = אף פעם. המשפט אומר שזו הפעם הראשונה.",
+   "wordIds": [
+    "currency"
+   ]
+  },
+  {
+   "id": "g3-049",
+   "floor": 3,
+   "type": 13,
+   "prompt": "Has she ___ been a volunteer?",
+   "options": [
+    "ever",
+    "never"
+   ],
+   "explainHe": "בשאלה משתמשים ב-ever.",
+   "wordIds": []
+  },
+  {
+   "id": "g3-050",
+   "floor": 3,
+   "type": 13,
+   "prompt": "We have ___ forgotten her kindness.",
+   "options": [
+    "never",
+    "ever"
+   ],
+   "explainHe": "never נותן משמעות שלילית: אף פעם לא שכחנו.",
+   "wordIds": [
+    "kindness"
+   ]
+  },
+  {
+   "id": "g3-051",
+   "floor": 3,
+   "type": 13,
+   "prompt": "He has ___ faced such a big problem before.",
+   "options": [
+    "never",
+    "ever"
+   ],
+   "explainHe": "במשפט חיובי עם משמעות של \"אף פעם\" משתמשים ב-never.",
+   "wordIds": [
+    "face"
+   ]
+  },
+  {
+   "id": "g3-052",
+   "floor": 3,
+   "type": 13,
+   "prompt": "Have they ___ watched a comedy together?",
+   "options": [
+    "ever",
+    "never"
+   ],
+   "explainHe": "Have they ever…? = האם הם אי פעם…?",
+   "wordIds": [
+    "comedy"
+   ]
+  },
+  {
+   "id": "g3-053",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "We",
+    "haven't",
+    "received",
+    "the payment",
+    "yet."
+   ],
+   "promptHe": "עוד לא קיבלנו את התשלום.",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "payment"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g3-054",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "Have",
+    "you",
+    "ever",
+    "lost",
+    "your wallet?"
+   ],
+   "promptHe": "האם איבדת פעם את הארנק שלך?",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "wallet"
+   ],
+   "hl": {
+    "aux": 0,
+    "v3": 3
+   }
+  },
+  {
+   "id": "g3-055",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "She",
+    "hasn't",
+    "postponed",
+    "the trip."
+   ],
+   "promptHe": "היא לא דחתה את הטיול.",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "postpone"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g3-056",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "Has",
+    "he",
+    "applied",
+    "for the job?"
+   ],
+   "promptHe": "האם הוא הגיש מועמדות לעבודה?",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "apply"
+   ],
+   "hl": {
+    "aux": 0,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g3-057",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "I",
+    "have",
+    "never",
+    "seen",
+    "a cartoon",
+    "like this."
+   ],
+   "promptHe": "אף פעם לא ראיתי סרט מצויר כזה.",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "cartoon"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 3
+   }
+  },
+  {
+   "id": "g3-058",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "Have",
+    "they",
+    "kept",
+    "in touch?"
+   ],
+   "promptHe": "האם הם שמרו על קשר?",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "keep-in-touch"
+   ],
+   "hl": {
+    "aux": 0,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g3-059",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "He",
+    "hasn't",
+    "caught",
+    "my attention."
+   ],
+   "promptHe": "הוא לא משך את תשומת ליבי.",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "catch-someone-s-attention"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g3-060",
+   "floor": 3,
+   "type": 12,
+   "tiles": [
+    "Have",
+    "you",
+    "ever",
+    "met",
+    "a stranger",
+    "like him?"
+   ],
+   "promptHe": "פגשת פעם אדם זר כמוהו?",
+   "explainHe": "שלילה: haven't/hasn't לפני V3. שאלה: Have/Has בהתחלה, ואחריו מי, ואז V3.",
+   "wordIds": [
+    "stranger"
+   ],
+   "hl": {
+    "aux": 0,
+    "v3": 3
+   }
+  },
+  {
+   "id": "g4-061",
+   "floor": 4,
+   "type": 13,
+   "prompt": "They have kept in touch ___ 2023.",
+   "options": [
+    "since",
+    "for"
+   ],
+   "explainHe": "since + נקודת זמן (2023).",
+   "wordIds": [
+    "keep-in-touch",
+    "since"
+   ]
+  },
+  {
+   "id": "g4-062",
+   "floor": 4,
+   "type": 13,
+   "prompt": "She has been a vegetarian ___ three years.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "explainHe": "for + משך זמן (three years).",
+   "wordIds": [
+    "vegetarian"
+   ]
+  },
+  {
+   "id": "g4-063",
+   "floor": 4,
+   "type": 13,
+   "prompt": "We have lived here ___ 2019.",
+   "options": [
+    "since",
+    "for"
+   ],
+   "explainHe": "since + נקודת זמן (2019).",
+   "wordIds": [
+    "since"
+   ]
+  },
+  {
+   "id": "g4-064",
+   "floor": 4,
+   "type": 13,
+   "prompt": "He has worked at the café ___ six months.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "explainHe": "for + משך זמן (six months).",
+   "wordIds": [
+    "caf"
+   ]
+  },
+  {
+   "id": "g4-065",
+   "floor": 4,
+   "type": 13,
+   "prompt": "I have missed my grandmother ___ Monday.",
+   "options": [
+    "since",
+    "for"
+   ],
+   "explainHe": "since + נקודת זמן (Monday).",
+   "wordIds": [
+    "miss-someone",
+    "since"
+   ]
+  },
+  {
+   "id": "g4-066",
+   "floor": 4,
+   "type": 13,
+   "prompt": "The shelter has offered this service ___ a long time.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "explainHe": "for + משך זמן (a long time).",
+   "wordIds": [
+    "service"
+   ]
+  },
+  {
+   "id": "g4-067",
+   "floor": 4,
+   "type": 13,
+   "prompt": "She has committed to helping ___ last summer.",
+   "options": [
+    "since",
+    "for"
+   ],
+   "explainHe": "since + נקודת זמן (last summer).",
+   "wordIds": [
+    "commit",
+    "since"
+   ]
+  },
+  {
+   "id": "g4-068",
+   "floor": 4,
+   "type": 13,
+   "prompt": "They have stayed at the hotel ___ two weeks.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "explainHe": "for + משך זמן (two weeks).",
+   "wordIds": [
+    "stay"
+   ]
+  },
+  {
+   "id": "g4-069",
+   "floor": 4,
+   "type": 13,
+   "prompt": "We haven't received the payment ___.",
+   "options": [
+    "yet",
+    "already",
+    "just"
+   ],
+   "explainHe": "yet בא בסוף משפט שלילה או שאלה.",
+   "wordIds": [
+    "payment"
+   ]
+  },
+  {
+   "id": "g4-070",
+   "floor": 4,
+   "type": 13,
+   "prompt": "I have ___ paid the tax. I did it before you asked.",
+   "options": [
+    "already",
+    "yet",
+    "just"
+   ],
+   "explainHe": "already = כבר, מוקדם מהצפוי. בא בין have ל-V3.",
+   "wordIds": [
+    "tax"
+   ]
+  },
+  {
+   "id": "g4-071",
+   "floor": 4,
+   "type": 13,
+   "prompt": "My brother has ___ got his driver's license – one minute ago!",
+   "options": [
+    "just",
+    "yet",
+    "already"
+   ],
+   "explainHe": "just = הרגע, ממש עכשיו. בא בין have ל-V3.",
+   "wordIds": [
+    "driver-s-license"
+   ]
+  },
+  {
+   "id": "g4-072",
+   "floor": 4,
+   "type": 13,
+   "prompt": "Have you converted your money ___?",
+   "options": [
+    "yet",
+    "just",
+    "already"
+   ],
+   "explainHe": "yet בסוף שאלה = כבר? / עד עכשיו?",
+   "wordIds": [
+    "convert"
+   ]
+  },
+  {
+   "id": "g4-073",
+   "floor": 4,
+   "type": 13,
+   "prompt": "She has ___ wrapped the gift. Look, it is ready!",
+   "options": [
+    "already",
+    "yet",
+    "never"
+   ],
+   "explainHe": "already במשפט חיובי = כבר.",
+   "wordIds": [
+    "wrap"
+   ]
+  },
+  {
+   "id": "g4-074",
+   "floor": 4,
+   "type": 13,
+   "prompt": "The organizer has ___ arrived. He is taking off his coat.",
+   "options": [
+    "just",
+    "yet",
+    "ever"
+   ],
+   "explainHe": "just = הרגע קרה.",
+   "wordIds": [
+    "organizer"
+   ]
+  },
+  {
+   "id": "g4-075",
+   "floor": 4,
+   "type": 12,
+   "tiles": [
+    "They",
+    "have",
+    "kept",
+    "in touch",
+    "since",
+    "2023."
+   ],
+   "promptHe": "הם שומרים על קשר מאז 2023.",
+   "explainHe": "just/already באים בין have/has ל-V3. yet בא בסוף. for/since באים עם ביטוי הזמן.",
+   "wordIds": [
+    "keep-in-touch",
+    "since"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g4-076",
+   "floor": 4,
+   "type": 12,
+   "tiles": [
+    "She",
+    "has",
+    "contributed",
+    "to the shelter",
+    "for",
+    "two years."
+   ],
+   "promptHe": "היא תורמת למקלט כבר שנתיים.",
+   "explainHe": "just/already באים בין have/has ל-V3. yet בא בסוף. for/since באים עם ביטוי הזמן.",
+   "wordIds": [
+    "contribute"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g4-077",
+   "floor": 4,
+   "type": 12,
+   "tiles": [
+    "I",
+    "have",
+    "already",
+    "paid",
+    "the tax."
+   ],
+   "promptHe": "כבר שילמתי את המס.",
+   "explainHe": "just/already באים בין have/has ל-V3. yet בא בסוף. for/since באים עם ביטוי הזמן.",
+   "wordIds": [
+    "tax"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 3
+   }
+  },
+  {
+   "id": "g4-078",
+   "floor": 4,
+   "type": 12,
+   "tiles": [
+    "We",
+    "haven't",
+    "seen",
+    "the sights",
+    "yet."
+   ],
+   "promptHe": "עוד לא ראינו את אתרי התיירות.",
+   "explainHe": "just/already באים בין have/has ל-V3. yet בא בסוף. for/since באים עם ביטוי הזמן.",
+   "wordIds": [
+    "the-sights"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g4-079",
+   "floor": 4,
+   "type": 12,
+   "tiles": [
+    "He",
+    "has",
+    "just",
+    "got",
+    "his license."
+   ],
+   "promptHe": "הוא בדיוק קיבל את הרישיון שלו.",
+   "explainHe": "just/already באים בין have/has ל-V3. yet בא בסוף. for/since באים עם ביטוי הזמן.",
+   "wordIds": [
+    "driver-s-license"
+   ],
+   "hl": {
+    "aux": 1,
+    "v3": 3
+   }
+  },
+  {
+   "id": "g4-080",
+   "floor": 4,
+   "type": 12,
+   "tiles": [
+    "Have",
+    "you",
+    "applied",
+    "yet?"
+   ],
+   "promptHe": "כבר הגשת מועמדות?",
+   "explainHe": "just/already באים בין have/has ל-V3. yet בא בסוף. for/since באים עם ביטוי הזמן.",
+   "wordIds": [
+    "apply"
+   ],
+   "hl": {
+    "aux": 0,
+    "v3": 2
+   }
+  },
+  {
+   "id": "g5-081",
+   "floor": 5,
+   "type": 14,
+   "prompt": "I ___ the tax the other day.",
+   "options": [
+    "paid",
+    "have paid"
+   ],
+   "explainHe": "the other day הוא זמן מוגדר בעבר, ולכן Past Simple.",
+   "wordIds": [
+    "tax",
+    "the-other-day"
+   ]
+  },
+  {
+   "id": "g5-082",
+   "floor": 5,
+   "type": 14,
+   "prompt": "I ___ the tax yet.",
+   "options": [
+    "haven't paid",
+    "didn't pay"
+   ],
+   "explainHe": "yet בסוף משפט שלילה: Present Perfect.",
+   "wordIds": [
+    "tax"
+   ]
+  },
+  {
+   "id": "g5-083",
+   "floor": 5,
+   "type": 14,
+   "prompt": "We ___ in this city since 2019.",
+   "options": [
+    "have lived",
+    "lived"
+   ],
+   "explainHe": "since מחבר את העבר להווה: Present Perfect.",
+   "wordIds": [
+    "since"
+   ]
+  },
+  {
+   "id": "g5-084",
+   "floor": 5,
+   "type": 14,
+   "prompt": "She ___ the sights yesterday.",
+   "options": [
+    "saw",
+    "has seen"
+   ],
+   "explainHe": "yesterday הוא זמן מוגדר: Past Simple.",
+   "wordIds": [
+    "the-sights"
+   ]
+  },
+  {
+   "id": "g5-085",
+   "floor": 5,
+   "type": 14,
+   "prompt": "___ you ever ___ a foreign currency?",
+   "options": [
+    "Have … used",
+    "Did … used"
+   ],
+   "explainHe": "ever = ניסיון חיים, בלי זמן מוגדר: Present Perfect.",
+   "wordIds": [
+    "currency"
+   ]
+  },
+  {
+   "id": "g5-086",
+   "floor": 5,
+   "type": 14,
+   "prompt": "They ___ the flight last week.",
+   "options": [
+    "postponed",
+    "have postponed"
+   ],
+   "explainHe": "last week הוא זמן מוגדר: Past Simple.",
+   "wordIds": [
+    "postpone"
+   ]
+  },
+  {
+   "id": "g5-087",
+   "floor": 5,
+   "type": 14,
+   "prompt": "I ___ my wallet. I can't find it!",
+   "options": [
+    "have lost",
+    "lost"
+   ],
+   "explainHe": "התוצאה חשובה עכשיו (אין לי ארנק), ואין זמן מוגדר: Present Perfect.",
+   "wordIds": [
+    "wallet"
+   ]
+  },
+  {
+   "id": "g5-088",
+   "floor": 5,
+   "type": 14,
+   "prompt": "He ___ for the job in 2024.",
+   "options": [
+    "applied",
+    "has applied"
+   ],
+   "explainHe": "in 2024 הוא זמן מוגדר: Past Simple.",
+   "wordIds": [
+    "apply"
+   ]
+  },
+  {
+   "id": "g5-089",
+   "floor": 5,
+   "type": 14,
+   "prompt": "We ___ in touch for ten years.",
+   "options": [
+    "have kept",
+    "kept"
+   ],
+   "explainHe": "for + משך שנמשך עד היום: Present Perfect.",
+   "wordIds": [
+    "keep-in-touch"
+   ]
+  },
+  {
+   "id": "g5-090",
+   "floor": 5,
+   "type": 14,
+   "prompt": "I ___ your brother the other day.",
+   "options": [
+    "met",
+    "have met"
+   ],
+   "explainHe": "the other day = לפני כמה ימים, זמן בעבר: Past Simple.",
+   "wordIds": [
+    "the-other-day"
+   ]
+  },
+  {
+   "id": "g5-091",
+   "floor": 5,
+   "type": 14,
+   "prompt": "She ___ a vegetarian since she was ten.",
+   "options": [
+    "has been",
+    "was"
+   ],
+   "explainHe": "since מחבר את העבר להווה: Present Perfect.",
+   "wordIds": [
+    "vegetarian",
+    "since"
+   ]
+  },
+  {
+   "id": "g5-092",
+   "floor": 5,
+   "type": 14,
+   "prompt": "The vet ___ the cat two hours ago.",
+   "options": [
+    "treated",
+    "has treated"
+   ],
+   "explainHe": "ago מסמן זמן מוגדר: Past Simple.",
+   "wordIds": [
+    "treat"
+   ]
+  },
+  {
+   "id": "g5-093",
+   "floor": 5,
+   "type": 14,
+   "prompt": "Have you had any ___ with animals?",
+   "options": [
+    "experience",
+    "the other day"
+   ],
+   "explainHe": "experience (ניסיון) הוא בדיוק המשמעות של Present Perfect.",
+   "wordIds": [
+    "experience"
+   ]
+  },
+  {
+   "id": "g5-094",
+   "floor": 5,
+   "type": 14,
+   "prompt": "My parents ___ of my plan yet.",
+   "options": [
+    "haven't approved",
+    "didn't approve"
+   ],
+   "explainHe": "yet מסמן שעדיין לא קרה עד עכשיו: Present Perfect.",
+   "wordIds": [
+    "approve-of"
+   ]
+  },
+  {
+   "id": "g5-095",
+   "floor": 5,
+   "type": 14,
+   "variant": "findWrong",
+   "prompt": "איזה משפט שגוי?",
+   "options": [
+    "I have paid the tax the other day.",
+    "I paid the tax the other day.",
+    "I have already paid the tax."
+   ],
+   "explainHe": "עם the other day (זמן מוגדר) לא משתמשים ב-Present Perfect.",
+   "wordIds": [
+    "tax",
+    "the-other-day"
+   ]
+  },
+  {
+   "id": "g5-096",
+   "floor": 5,
+   "type": 14,
+   "variant": "findWrong",
+   "prompt": "איזה משפט שגוי?",
+   "options": [
+    "She has seen the sights yesterday.",
+    "She saw the sights yesterday.",
+    "She has seen the sights."
+   ],
+   "explainHe": "עם yesterday לא משתמשים ב-Present Perfect.",
+   "wordIds": [
+    "the-sights"
+   ]
+  },
+  {
+   "id": "g5-097",
+   "floor": 5,
+   "type": 14,
+   "variant": "findWrong",
+   "prompt": "איזה משפט שגוי?",
+   "options": [
+    "We live here since 2019.",
+    "We have lived here since 2019.",
+    "We moved here in 2019."
+   ],
+   "explainHe": "עם since צריך Present Perfect: have lived.",
+   "wordIds": [
+    "since"
+   ]
+  },
+  {
+   "id": "g5-098",
+   "floor": 5,
+   "type": 14,
+   "variant": "findWrong",
+   "prompt": "איזה משפט שגוי?",
+   "options": [
+    "He has applied for the job last month.",
+    "He applied for the job last month.",
+    "He has just applied for the job."
+   ],
+   "explainHe": "last month הוא זמן מוגדר: Past Simple.",
+   "wordIds": [
+    "apply"
+   ]
+  },
+  {
+   "id": "g5-099",
+   "floor": 5,
+   "type": 14,
+   "variant": "findWrong",
+   "prompt": "איזה משפט שגוי?",
+   "options": [
+    "Did you ever lose your wallet?",
+    "Have you ever lost your wallet?",
+    "I lost my wallet last week."
+   ],
+   "explainHe": "לשאלת \"האם אי פעם\" משתמשים ב-Have you ever…?",
+   "wordIds": [
+    "wallet"
+   ]
+  },
+  {
+   "id": "g5-100",
+   "floor": 5,
+   "type": 14,
+   "variant": "findWrong",
+   "prompt": "איזה משפט שגוי?",
+   "options": [
+    "They have postponed the trip two days ago.",
+    "They postponed the trip two days ago.",
+    "They haven't postponed the trip yet."
+   ],
+   "explainHe": "ago מסמן זמן מוגדר: Past Simple.",
+   "wordIds": [
+    "postpone"
+   ]
+  }
+ ],
+ "journal": {
+  "subjects": [
+   "I",
+   "My friend",
+   "My family",
+   "We"
+  ],
+  "sentences": [
+   {
+    "predicates": [
+     [
+      "visited",
+      "the sights of a new city",
+      "the-sights"
+     ],
+     [
+      "found",
+      "a lovely café",
+      "caf"
+     ],
+     [
+      "stayed",
+      "at great accommodations",
+      "accommodations"
+     ]
+    ]
+   },
+   {
+    "predicates": [
+     [
+      "contributed",
+      "to an animal shelter",
+      "contribute"
+     ],
+     [
+      "done",
+      "my best to help others",
+      "do-one-s-best"
+     ],
+     [
+      "treated",
+      "a hurt bird kindly",
+      "treat"
+     ]
+    ]
+   },
+   {
+    "predicates": [
+     [
+      "kept",
+      "in touch with an old friend",
+      "keep-in-touch"
+     ],
+     [
+      "missed",
+      "my grandmother",
+      "miss-someone"
+     ],
+     [
+      "met",
+      "a kind stranger",
+      "stranger"
+     ]
+    ]
+   },
+   {
+    "predicates": [
+     [
+      "faced",
+      "a lot of stress",
+      "stress"
+     ],
+     [
+      "applied",
+      "for a summer program",
+      "program"
+     ],
+     [
+      "had",
+      "an amazing experience",
+      "experience"
+     ]
+    ]
+   },
+   {
+    "predicates": [
+     [
+      "saved",
+      "money in my savings",
+      "savings"
+     ],
+     [
+      "converted",
+      "shekels into dollars",
+      "convert"
+     ],
+     [
+      "planned",
+      "a budget for a trip",
+      "budget"
+     ]
+    ]
+   }
+  ],
+  "endings": [
+   "",
+   "since 2024",
+   "for a long time",
+   "this year"
+  ]
+ }
+}

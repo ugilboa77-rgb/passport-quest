@@ -3,25 +3,64 @@
   "id": "budget",
   "en": "budget",
   "label": "budget",
-  "pos": null,
+  "pos": "n",
   "he": "תקציב",
-  "district": "money"
+  "district": "money",
+  "example": "We have planned a budget for the school trip.",
+  "target": "budget",
+  "exampleHe": "תכננו תקציב לטיול השנתי.",
+  "distractors": [
+   "income",
+   "savings",
+   "payment"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "currency",
   "en": "currency",
   "label": "currency",
-  "pos": null,
+  "pos": "n",
   "he": "מטבע (של מדינה)",
-  "district": "money"
+  "district": "money",
+  "example": "Have you ever used a foreign currency?",
+  "target": "currency",
+  "exampleHe": "האם השתמשת פעם במטבע זר?",
+  "distractors": [
+   "exchange",
+   "rate",
+   "wallet"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "income",
   "en": "income",
   "label": "income",
-  "pos": null,
+  "pos": "n",
   "he": "הכנסה",
-  "district": "money"
+  "district": "money",
+  "example": "Their income has grown this year.",
+  "target": "income",
+  "exampleHe": "ההכנסה שלהם גדלה השנה.",
+  "distractors": [
+   "budget",
+   "savings",
+   "tax"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "tax",
@@ -29,31 +68,103 @@
   "label": "tax (n)",
   "pos": "n",
   "he": "מס",
-  "district": "money"
+  "district": "money",
+  "example": "I have already paid the tax.",
+  "target": "tax",
+  "exampleHe": "כבר שילמתי את המס.",
+  "distractors": [
+   "payment",
+   "receipt",
+   "income"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "savings",
   "en": "savings",
   "label": "savings",
-  "pos": null,
+  "pos": "n",
   "he": "חסכונות",
-  "district": "money"
+  "district": "money",
+  "example": "She has spent all her savings on a new bike.",
+  "target": "savings",
+  "exampleHe": "היא הוציאה את כל החסכונות שלה על אופניים חדשים.",
+  "distractors": [
+   "income",
+   "budget",
+   "property"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "payment",
   "en": "payment",
   "label": "payment",
-  "pos": null,
+  "pos": "n",
   "he": "תשלום",
-  "district": "money"
+  "district": "money",
+  "example": "We haven't received the payment yet.",
+  "target": "payment",
+  "exampleHe": "עוד לא קיבלנו את התשלום.",
+  "distractors": [
+   "receipt",
+   "tax",
+   "sale"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "pay",
+   "n": "payment"
+  },
+  "familyQuiz": {
+   "sentence": "I have made the ___ online.",
+   "options": [
+    "payment",
+    "pay",
+    "paid"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "receipt",
   "en": "receipt",
   "label": "receipt",
-  "pos": null,
+  "pos": "n",
   "he": "קבלה",
-  "district": "money"
+  "district": "money",
+  "example": "Have you kept the receipt?",
+  "target": "receipt",
+  "exampleHe": "שמרת את הקבלה?",
+  "distractors": [
+   "payment",
+   "wallet",
+   "tip"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "receive",
+   "n": "receipt"
+  },
+  "familyQuiz": {
+   "sentence": "I have ___ your letter.",
+   "options": [
+    "received",
+    "receipt",
+    "receiving"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "tip",
@@ -61,7 +172,24 @@
   "label": "tip (n)",
   "pos": "n",
   "he": "טיפ, תשר / עצה",
-  "district": "money"
+  "district": "money",
+  "example": "He has left a big tip for the waiter.",
+  "target": "tip",
+  "exampleHe": "הוא השאיר טיפ גדול למלצר.",
+  "distractors": [
+   "payment",
+   "rate",
+   "sale"
+  ],
+  "altMeaning": {
+   "he": "עצה",
+   "en": "Here is a useful tip: study a little every day.",
+   "exampleHe": "הנה עצה מועילה: ללמוד קצת כל יום."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "rate",
@@ -69,23 +197,70 @@
   "label": "rate (n)",
   "pos": "n",
   "he": "שער (המרה) / קצב",
-  "district": "money"
+  "district": "money",
+  "example": "The exchange rate has gone up.",
+  "target": "rate",
+  "exampleHe": "שער ההמרה עלה.",
+  "distractors": [
+   "currency",
+   "tip",
+   "economy"
+  ],
+  "altMeaning": {
+   "he": "קצב",
+   "en": "Your heart rate goes up when you run.",
+   "exampleHe": "קצב הלב שלך עולה כשאתה רץ."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "sale",
   "en": "sale",
   "label": "sale",
-  "pos": null,
+  "pos": "n",
   "he": "מכירה / מבצע",
-  "district": "money"
+  "district": "money",
+  "example": "The shop has put all the shoes on sale.",
+  "target": "sale",
+  "exampleHe": "החנות הוציאה את כל הנעליים למבצע.",
+  "distractors": [
+   "tip",
+   "payment",
+   "receipt"
+  ],
+  "altMeaning": {
+   "he": "מכירה",
+   "en": "Their old car is for sale.",
+   "exampleHe": "המכונית הישנה שלהם עומדת למכירה."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "wallet",
   "en": "wallet",
   "label": "wallet",
-  "pos": null,
+  "pos": "n",
   "he": "ארנק",
-  "district": "money"
+  "district": "money",
+  "example": "Oh no! I have lost my wallet.",
+  "target": "wallet",
+  "exampleHe": "אוי לא! איבדתי את הארנק שלי.",
+  "distractors": [
+   "receipt",
+   "property",
+   "currency"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "exchange",
@@ -93,39 +268,114 @@
   "label": "exchange (n)",
   "pos": "n",
   "he": "החלפה, המרה",
-  "district": "money"
+  "district": "money",
+  "example": "Have you found a good place for currency exchange?",
+  "target": "exchange",
+  "exampleHe": "מצאת מקום טוב להמרת מטבע?",
+  "distractors": [
+   "rate",
+   "currency",
+   "convert"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "economy",
   "en": "economy",
   "label": "economy",
-  "pos": null,
+  "pos": "n",
   "he": "כלכלה",
-  "district": "money"
+  "district": "money",
+  "example": "The economy has improved since last year.",
+  "target": "economy",
+  "exampleHe": "הכלכלה השתפרה מאז השנה שעברה.",
+  "distractors": [
+   "income",
+   "budget",
+   "billion"
+  ],
+  "altMeaning": null,
+  "family": {
+   "n": "economy",
+   "adj": "economic"
+  },
+  "familyQuiz": {
+   "sentence": "The country has had ___ problems.",
+   "options": [
+    "economic",
+    "economy",
+    "economically"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "billion",
   "en": "billion",
   "label": "billion",
-  "pos": null,
+  "pos": "n",
   "he": "מיליארד",
-  "district": "money"
+  "district": "money",
+  "example": "The company has earned a billion dollars.",
+  "target": "billion",
+  "exampleHe": "החברה הרוויחה מיליארד דולר.",
+  "distractors": [
+   "economy",
+   "income",
+   "property"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "property",
   "en": "property",
   "label": "property",
-  "pos": null,
+  "pos": "n",
   "he": "רכוש, נכס",
-  "district": "money"
+  "district": "money",
+  "example": "This old house has been their property for many years.",
+  "target": "property",
+  "exampleHe": "הבית הישן הזה הוא הרכוש שלהם כבר שנים רבות.",
+  "distractors": [
+   "savings",
+   "wallet",
+   "budget"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "be-short-of",
   "en": "be short of",
   "label": "be short of",
-  "pos": null,
+  "pos": "phrase",
   "he": "לא להיות לו מספיק, לחסור",
-  "district": "money"
+  "district": "money",
+  "example": "We have been short of money this month.",
+  "target": "been short of",
+  "exampleHe": "חסר לנו כסף החודש.",
+  "distractors": [
+   "estimate",
+   "convert",
+   "savings"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "been short of",
+  "golden": false
  },
  {
   "id": "estimate",
@@ -133,7 +383,20 @@
   "label": "estimate (v)",
   "pos": "v",
   "he": "להעריך (כמות)",
-  "district": "money"
+  "district": "money",
+  "example": "He has estimated the cost of the trip.",
+  "target": "estimated",
+  "exampleHe": "הוא העריך את עלות הטיול.",
+  "distractors": [
+   "convert",
+   "be-short-of",
+   "exchange"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "estimated",
+  "golden": false
  },
  {
   "id": "convert",
@@ -141,47 +404,135 @@
   "label": "convert (v)",
   "pos": "v",
   "he": "להמיר",
-  "district": "money"
+  "district": "money",
+  "example": "I have converted my shekels into dollars.",
+  "target": "converted",
+  "exampleHe": "המרתי את השקלים שלי לדולרים.",
+  "distractors": [
+   "estimate",
+   "exchange",
+   "be-short-of"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "convert",
+   "n": "conversion"
+  },
+  "familyQuiz": {
+   "sentence": "The bank has ___ my money into euros.",
+   "options": [
+    "converted",
+    "conversion",
+    "converts"
+   ]
+  },
+  "v3": "converted",
+  "golden": false
  },
  {
   "id": "accommodations",
   "en": "accommodations",
   "label": "accommodations",
-  "pos": null,
+  "pos": "n",
   "he": "מקומות לינה",
-  "district": "travel"
+  "district": "travel",
+  "example": "We have found cheap accommodations near the beach.",
+  "target": "accommodations",
+  "exampleHe": "מצאנו מקומות לינה זולים ליד החוף.",
+  "distractors": [
+   "caf",
+   "vehicle",
+   "package"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "caf",
   "en": "café",
   "label": "café",
-  "pos": null,
+  "pos": "n",
   "he": "בית קפה",
-  "district": "travel"
+  "district": "travel",
+  "example": "We have stopped at a small café for lunch.",
+  "target": "café",
+  "exampleHe": "עצרנו בבית קפה קטן לארוחת צהריים.",
+  "distractors": [
+   "accommodations",
+   "the-sights",
+   "link"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "the-sights",
   "en": "the sights",
   "label": "the sights",
-  "pos": null,
+  "pos": "n",
   "he": "אתרי התיירות",
-  "district": "travel"
+  "district": "travel",
+  "example": "Have you seen the sights of London?",
+  "target": "the sights",
+  "exampleHe": "ראית את אתרי התיירות של לונדון?",
+  "distractors": [
+   "accommodations",
+   "caf",
+   "package"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "driver-s-license",
   "en": "driver's license",
   "label": "driver's license",
-  "pos": null,
+  "pos": "n",
   "he": "רישיון נהיגה",
-  "district": "travel"
+  "district": "travel",
+  "example": "My brother has just got his driver's license.",
+  "target": "driver's license",
+  "exampleHe": "אחי בדיוק קיבל רישיון נהיגה.",
+  "distractors": [
+   "vehicle",
+   "tire",
+   "file"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "vehicle",
   "en": "vehicle",
   "label": "vehicle",
-  "pos": null,
+  "pos": "n",
   "he": "כלי רכב",
-  "district": "travel"
+  "district": "travel",
+  "example": "They have parked the vehicle outside.",
+  "target": "vehicle",
+  "exampleHe": "הם החנו את כלי הרכב בחוץ.",
+  "distractors": [
+   "tire",
+   "driver-s-license",
+   "package"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "tire",
@@ -189,15 +540,41 @@
   "label": "tire (n)",
   "pos": "n",
   "he": "צמיג",
-  "district": "travel"
+  "district": "travel",
+  "example": "Dad has changed the flat tire.",
+  "target": "tire",
+  "exampleHe": "אבא החליף את הצמיג המפונצ'ר.",
+  "distractors": [
+   "vehicle",
+   "package",
+   "link"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "package",
   "en": "package",
   "label": "package",
-  "pos": null,
+  "pos": "n",
   "he": "חבילה",
-  "district": "travel"
+  "district": "travel",
+  "example": "The mailman has brought a package for you.",
+  "target": "package",
+  "exampleHe": "הדוור הביא לך חבילה.",
+  "distractors": [
+   "file",
+   "link",
+   "tire"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "stay",
@@ -205,15 +582,45 @@
   "label": "stay (v)",
   "pos": "v",
   "he": "להישאר / להתאכסן",
-  "district": "travel"
+  "district": "travel",
+  "example": "We have stayed at a lovely hotel.",
+  "target": "stayed",
+  "exampleHe": "התאכסנו במלון נחמד.",
+  "distractors": [
+   "postpone",
+   "change",
+   "miss-someone"
+  ],
+  "altMeaning": {
+   "he": "להישאר",
+   "en": "Please stay here until I come back.",
+   "exampleHe": "בבקשה תישאר כאן עד שאחזור."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": "stayed",
+  "golden": false
  },
  {
   "id": "postpone",
   "en": "postpone",
   "label": "postpone",
-  "pos": null,
+  "pos": "v",
   "he": "לדחות (למועד מאוחר)",
-  "district": "travel"
+  "district": "travel",
+  "example": "They have postponed the flight until Monday.",
+  "target": "postponed",
+  "exampleHe": "הם דחו את הטיסה ליום שני.",
+  "distractors": [
+   "stay",
+   "change",
+   "keep-in-touch"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "postponed",
+  "golden": false
  },
  {
   "id": "top",
@@ -221,7 +628,20 @@
   "label": "top (adj)",
   "pos": "adj",
   "he": "עליון, המוביל",
-  "district": "travel"
+  "district": "travel",
+  "example": "We have visited the top museums in Paris.",
+  "target": "top",
+  "exampleHe": "ביקרנו במוזיאונים המובילים בפריז.",
+  "distractors": [
+   "spare",
+   "broad",
+   "caf"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "spare",
@@ -229,31 +649,87 @@
   "label": "spare (adj)",
   "pos": "adj",
   "he": "רזרבי / פנוי",
-  "district": "travel"
+  "district": "travel",
+  "example": "I have brought a spare key, just in case.",
+  "target": "spare",
+  "exampleHe": "הבאתי מפתח רזרבי, למקרה הצורך.",
+  "distractors": [
+   "top",
+   "broad",
+   "package"
+  ],
+  "altMeaning": {
+   "he": "פנוי",
+   "en": "I haven't had any spare time today.",
+   "exampleHe": "לא היה לי שום זמן פנוי היום."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "broad",
   "en": "broad",
   "label": "broad",
-  "pos": null,
+  "pos": "adj",
   "he": "רחב",
-  "district": "travel"
+  "district": "travel",
+  "example": "They have built a broad road to the airport.",
+  "target": "broad",
+  "exampleHe": "הם בנו כביש רחב לשדה התעופה.",
+  "distractors": [
+   "top",
+   "spare",
+   "vehicle"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "keep-in-touch",
   "en": "keep in touch",
   "label": "keep in touch",
-  "pos": null,
+  "pos": "phrase",
   "he": "לשמור על קשר",
-  "district": "travel"
+  "district": "travel",
+  "example": "We have kept in touch since the trip.",
+  "target": "kept in touch",
+  "exampleHe": "שמרנו על קשר מאז הטיול.",
+  "distractors": [
+   "miss-someone",
+   "stay",
+   "link"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "kept in touch",
+  "golden": false
  },
  {
   "id": "miss-someone",
   "en": "miss (someone)",
   "label": "miss (someone)",
-  "pos": null,
+  "pos": "v",
   "he": "להתגעגע (למישהו)",
-  "district": "travel"
+  "district": "travel",
+  "example": "I have missed my grandmother so much.",
+  "target": "missed",
+  "exampleHe": "התגעגעתי לסבתא שלי כל כך.",
+  "distractors": [
+   "keep-in-touch",
+   "stay",
+   "postpone"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "missed",
+  "golden": false
  },
  {
   "id": "file",
@@ -261,7 +737,24 @@
   "label": "file (n)",
   "pos": "n",
   "he": "קובץ / תיק",
-  "district": "travel"
+  "district": "travel",
+  "example": "I have sent you the file with our photos.",
+  "target": "file",
+  "exampleHe": "שלחתי לך את הקובץ עם התמונות שלנו.",
+  "distractors": [
+   "link",
+   "package",
+   "driver-s-license"
+  ],
+  "altMeaning": {
+   "he": "תיק",
+   "en": "The teacher keeps a file for every student.",
+   "exampleHe": "המורה מחזיקה תיק לכל תלמיד."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "link",
@@ -269,7 +762,20 @@
   "label": "link (n)",
   "pos": "n",
   "he": "קישור",
-  "district": "travel"
+  "district": "travel",
+  "example": "She has shared a link to the hotel's website.",
+  "target": "link",
+  "exampleHe": "היא שיתפה קישור לאתר של המלון.",
+  "distractors": [
+   "file",
+   "package",
+   "caf"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "change",
@@ -277,55 +783,210 @@
   "label": "change (v)",
   "pos": "v",
   "he": "לשנות / להחליף",
-  "district": "travel"
+  "district": "travel",
+  "example": "We have changed our plans.",
+  "target": "changed",
+  "exampleHe": "שינינו את התוכניות שלנו.",
+  "distractors": [
+   "postpone",
+   "stay",
+   "keep-in-touch"
+  ],
+  "altMeaning": {
+   "he": "להחליף (כסף)",
+   "en": "Can you change 100 shekels into dollars?",
+   "exampleHe": "אתה יכול להחליף 100 שקלים לדולרים?"
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": "changed",
+  "golden": false
  },
  {
   "id": "commit",
   "en": "commit",
   "label": "commit",
-  "pos": null,
+  "pos": "v",
   "he": "להתחייב",
-  "district": "pets"
+  "district": "pets",
+  "example": "She has committed to helping at the shelter every week.",
+  "target": "committed",
+  "exampleHe": "היא התחייבה לעזור במקלט כל שבוע.",
+  "distractors": [
+   "contribute",
+   "represent",
+   "seek"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "commit",
+   "n": "commitment"
+  },
+  "familyQuiz": {
+   "sentence": "She has ___ to help every week.",
+   "options": [
+    "committed",
+    "commitment",
+    "committing"
+   ]
+  },
+  "v3": "committed",
+  "golden": false
  },
  {
   "id": "commitment",
   "en": "commitment",
   "label": "commitment",
-  "pos": null,
+  "pos": "n",
   "he": "מחויבות, התחייבות",
-  "district": "pets"
+  "district": "pets",
+  "example": "Your commitment to the animals has been amazing.",
+  "target": "commitment",
+  "exampleHe": "המחויבות שלך לבעלי החיים הייתה מדהימה.",
+  "distractors": [
+   "contribution",
+   "kindness",
+   "service"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "commit",
+   "n": "commitment"
+  },
+  "familyQuiz": {
+   "sentence": "Thank you for your ___ to the shelter.",
+   "options": [
+    "commitment",
+    "commit",
+    "committed"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "contribute",
   "en": "contribute",
   "label": "contribute",
-  "pos": null,
+  "pos": "v",
   "he": "לתרום",
-  "district": "pets"
+  "district": "pets",
+  "example": "Many people have contributed money to the shelter.",
+  "target": "contributed",
+  "exampleHe": "הרבה אנשים תרמו כסף למקלט.",
+  "distractors": [
+   "commit",
+   "represent",
+   "surround"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "contribute",
+   "n": "contribution"
+  },
+  "familyQuiz": {
+   "sentence": "Many people have ___ food to the shelter.",
+   "options": [
+    "contributed",
+    "contribution",
+    "contributes"
+   ]
+  },
+  "v3": "contributed",
+  "golden": false
  },
  {
   "id": "contribution",
   "en": "contribution",
   "label": "contribution",
-  "pos": null,
+  "pos": "n",
   "he": "תרומה",
-  "district": "pets"
+  "district": "pets",
+  "example": "Your contribution has helped many dogs.",
+  "target": "contribution",
+  "exampleHe": "התרומה שלך עזרה להרבה כלבים.",
+  "distractors": [
+   "commitment",
+   "reward",
+   "service"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "contribute",
+   "n": "contribution"
+  },
+  "familyQuiz": {
+   "sentence": "Your ___ has helped many dogs.",
+   "options": [
+    "contribution",
+    "contribute",
+    "contributed"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "organizer",
   "en": "organizer",
   "label": "organizer",
-  "pos": null,
+  "pos": "n",
   "he": "מארגן",
-  "district": "pets"
+  "district": "pets",
+  "example": "The organizer has thanked all the volunteers.",
+  "target": "organizer",
+  "exampleHe": "המארגן הודה לכל המתנדבים.",
+  "distractors": [
+   "client",
+   "program",
+   "service"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "organize",
+   "n": "organizer"
+  },
+  "familyQuiz": {
+   "sentence": "The ___ of the event has thanked us.",
+   "options": [
+    "organizer",
+    "organize",
+    "organized"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "kindness",
   "en": "kindness",
   "label": "kindness",
-  "pos": null,
+  "pos": "n",
   "he": "טוב לב",
-  "district": "pets"
+  "district": "pets",
+  "example": "We have never forgotten her kindness.",
+  "target": "kindness",
+  "exampleHe": "מעולם לא שכחנו את טוב הלב שלה.",
+  "distractors": [
+   "commitment",
+   "reward",
+   "service"
+  ],
+  "altMeaning": null,
+  "family": {
+   "adj": "kind",
+   "n": "kindness"
+  },
+  "familyQuiz": {
+   "sentence": "Thank you for your ___.",
+   "options": [
+    "kindness",
+    "kind",
+    "kindly"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "reward",
@@ -333,31 +994,83 @@
   "label": "reward (n)",
   "pos": "n",
   "he": "פרס, תגמול",
-  "district": "pets"
+  "district": "pets",
+  "example": "The children have received a reward for their help.",
+  "target": "reward",
+  "exampleHe": "הילדים קיבלו פרס על העזרה שלהם.",
+  "distractors": [
+   "contribution",
+   "bandage",
+   "service"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "bring-someone-happiness",
   "en": "bring someone happiness",
   "label": "bring someone happiness",
-  "pos": null,
+  "pos": "phrase",
   "he": "להשמיח מישהו",
-  "district": "pets"
+  "district": "pets",
+  "example": "This little dog has brought us happiness.",
+  "target": "brought us happiness",
+  "exampleHe": "הכלב הקטן הזה השמיח אותנו.",
+  "distractors": [
+   "do-one-s-best",
+   "wish-somebody-luck",
+   "be-willing-to"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "brought",
+  "golden": false
  },
  {
   "id": "do-one-s-best",
   "en": "do one's best",
   "label": "do one's best",
-  "pos": null,
+  "pos": "phrase",
   "he": "לעשות כמיטב יכולתו",
-  "district": "pets"
+  "district": "pets",
+  "example": "I have done my best to help the cat.",
+  "target": "done my best",
+  "exampleHe": "עשיתי כמיטב יכולתי כדי לעזור לחתול.",
+  "distractors": [
+   "be-willing-to",
+   "bring-someone-happiness",
+   "commit"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "done",
+  "golden": false
  },
  {
   "id": "be-willing-to",
   "en": "be willing to",
   "label": "be willing to",
-  "pos": null,
+  "pos": "phrase",
   "he": "להיות מוכן ל-",
-  "district": "pets"
+  "district": "pets",
+  "example": "Are you willing to walk the dogs on Friday?",
+  "target": "willing to",
+  "exampleHe": "אתה מוכן להוציא את הכלבים לטיול ביום שישי?",
+  "distractors": [
+   "do-one-s-best",
+   "wish-somebody-luck",
+   "commit"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "been willing to",
+  "golden": false
  },
  {
   "id": "bandage",
@@ -365,7 +1078,20 @@
   "label": "bandage (n)",
   "pos": "n",
   "he": "תחבושת",
-  "district": "pets"
+  "district": "pets",
+  "example": "The vet has put a bandage on the dog's leg.",
+  "target": "bandage",
+  "exampleHe": "הווטרינרית שמה תחבושת על הרגל של הכלב.",
+  "distractors": [
+   "reward",
+   "service",
+   "program"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "treat",
@@ -373,7 +1099,34 @@
   "label": "treat (v)",
   "pos": "v",
   "he": "לטפל ב- / להתייחס ל- / לפנק",
-  "district": "pets"
+  "district": "pets",
+  "example": "The vet has treated the injured cat.",
+  "target": "treated",
+  "exampleHe": "הווטרינר טיפל בחתול הפצוע.",
+  "distractors": [
+   "surround",
+   "wrap",
+   "seek"
+  ],
+  "altMeaning": {
+   "he": "לפנק",
+   "en": "Let's treat ourselves to ice cream!",
+   "exampleHe": "בואו נפנק את עצמנו בגלידה!"
+  },
+  "family": {
+   "v": "treat",
+   "n": "treatment"
+  },
+  "familyQuiz": {
+   "sentence": "The dog has received good ___ at the clinic.",
+   "options": [
+    "treatment",
+    "treat",
+    "treated"
+   ]
+  },
+  "v3": "treated",
+  "golden": false
  },
  {
   "id": "service",
@@ -381,23 +1134,62 @@
   "label": "service (n)",
   "pos": "n",
   "he": "שירות",
-  "district": "pets"
+  "district": "pets",
+  "example": "The shelter has offered a free service for pet owners.",
+  "target": "service",
+  "exampleHe": "המקלט הציע שירות חינם לבעלי חיות מחמד.",
+  "distractors": [
+   "program",
+   "client",
+   "reward"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "seek",
   "en": "seek",
   "label": "seek",
-  "pos": null,
+  "pos": "v",
   "he": "לחפש, לבקש",
-  "district": "pets"
+  "district": "pets",
+  "example": "We have sought help for the lost dog.",
+  "target": "sought",
+  "exampleHe": "ביקשנו עזרה עבור הכלב האבוד.",
+  "distractors": [
+   "surround",
+   "wrap",
+   "represent"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "sought",
+  "golden": false
  },
  {
   "id": "surround",
   "en": "surround",
   "label": "surround",
-  "pos": null,
+  "pos": "v",
   "he": "להקיף",
-  "district": "pets"
+  "district": "pets",
+  "example": "The puppies have surrounded the new volunteer.",
+  "target": "surrounded",
+  "exampleHe": "הגורים הקיפו את המתנדבת החדשה.",
+  "distractors": [
+   "wrap",
+   "seek",
+   "treat"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "surrounded",
+  "golden": false
  },
  {
   "id": "wrap",
@@ -405,23 +1197,62 @@
   "label": "wrap (v)",
   "pos": "v",
   "he": "לעטוף",
-  "district": "pets"
+  "district": "pets",
+  "example": "She has wrapped the puppy in a warm blanket.",
+  "target": "wrapped",
+  "exampleHe": "היא עטפה את הגור בשמיכה חמה.",
+  "distractors": [
+   "surround",
+   "treat",
+   "seek"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "wrapped",
+  "golden": false
  },
  {
   "id": "wish-somebody-luck",
   "en": "wish somebody luck",
   "label": "wish somebody luck",
-  "pos": null,
+  "pos": "phrase",
   "he": "לאחל למישהו בהצלחה",
-  "district": "pets"
+  "district": "pets",
+  "example": "We have wished him luck in the race.",
+  "target": "wished him luck",
+  "exampleHe": "איחלנו לו בהצלחה במרוץ.",
+  "distractors": [
+   "bring-someone-happiness",
+   "do-one-s-best",
+   "be-willing-to"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "wished",
+  "golden": false
  },
  {
   "id": "client",
   "en": "client",
   "label": "client",
-  "pos": null,
+  "pos": "n",
   "he": "לקוח",
-  "district": "pets"
+  "district": "pets",
+  "example": "The vet has seen ten clients today.",
+  "target": "clients",
+  "exampleHe": "הווטרינר ראה היום עשרה לקוחות.",
+  "distractors": [
+   "organizer",
+   "service",
+   "program"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "program",
@@ -429,79 +1260,251 @@
   "label": "program (n)",
   "pos": "n",
   "he": "תוכנית",
-  "district": "pets"
+  "district": "pets",
+  "example": "The shelter has started a new program for kids.",
+  "target": "program",
+  "exampleHe": "המקלט התחיל תוכנית חדשה לילדים.",
+  "distractors": [
+   "service",
+   "construction",
+   "client"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "represent",
   "en": "represent",
   "label": "represent",
-  "pos": null,
+  "pos": "v",
   "he": "לייצג",
-  "district": "pets"
+  "district": "pets",
+  "example": "Dana has represented our class at the event.",
+  "target": "represented",
+  "exampleHe": "דנה ייצגה את הכיתה שלנו באירוע.",
+  "distractors": [
+   "contribute",
+   "commit",
+   "surround"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "represent",
+   "n": "representative"
+  },
+  "familyQuiz": {
+   "sentence": "Dana is our class ___.",
+   "options": [
+    "representative",
+    "represent",
+    "represented"
+   ]
+  },
+  "v3": "represented",
+  "golden": false
  },
  {
   "id": "successfully",
   "en": "successfully",
   "label": "successfully",
-  "pos": null,
+  "pos": "adv",
   "he": "בהצלחה",
-  "district": "pets"
+  "district": "pets",
+  "example": "They have successfully found homes for ten cats.",
+  "target": "successfully",
+  "exampleHe": "הם מצאו בהצלחה בתים לעשרה חתולים.",
+  "distractors": [
+   "kindness",
+   "service",
+   "commitment"
+  ],
+  "altMeaning": null,
+  "family": {
+   "n": "success",
+   "adj": "successful",
+   "adv": "successfully"
+  },
+  "familyQuiz": {
+   "sentence": "They have ___ finished the project.",
+   "options": [
+    "successfully",
+    "success",
+    "successful"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "construction",
   "en": "construction",
   "label": "construction",
-  "pos": null,
+  "pos": "n",
   "he": "בנייה",
-  "district": "pets"
+  "district": "pets",
+  "example": "The construction of the new shelter has ended.",
+  "target": "construction",
+  "exampleHe": "הבנייה של המקלט החדש הסתיימה.",
+  "distractors": [
+   "program",
+   "service",
+   "organizer"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "construct",
+   "n": "construction"
+  },
+  "familyQuiz": {
+   "sentence": "The ___ of the building has ended.",
+   "options": [
+    "construction",
+    "construct",
+    "constructed"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "angry",
   "en": "angry",
   "label": "angry",
-  "pos": null,
+  "pos": "adj",
   "he": "כועס",
-  "district": "people"
+  "district": "people",
+  "example": "Why have you been so angry today?",
+  "target": "angry",
+  "exampleHe": "למה היית כל כך כועס היום?",
+  "distractors": [
+   "curly",
+   "slim",
+   "individual"
+  ],
+  "altMeaning": null,
+  "family": {
+   "n": "anger",
+   "adj": "angry",
+   "adv": "angrily"
+  },
+  "familyQuiz": {
+   "sentence": "Why are you so ___?",
+   "options": [
+    "angry",
+    "anger",
+    "angrily"
+   ]
+  },
+  "v3": null,
+  "golden": false
  },
  {
   "id": "curly",
   "en": "curly",
   "label": "curly",
-  "pos": null,
+  "pos": "adj",
   "he": "מתולתל",
-  "district": "people"
+  "district": "people",
+  "example": "My sister has always had curly hair.",
+  "target": "curly",
+  "exampleHe": "לאחותי תמיד היה שיער מתולתל.",
+  "distractors": [
+   "slim",
+   "angry",
+   "individual"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "slim",
   "en": "slim",
   "label": "slim",
-  "pos": null,
+  "pos": "adj",
   "he": "רזה",
-  "district": "people"
+  "district": "people",
+  "example": "He has become slim since he started running.",
+  "target": "slim",
+  "exampleHe": "הוא נעשה רזה מאז שהתחיל לרוץ.",
+  "distractors": [
+   "curly",
+   "angry",
+   "vegetarian"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "stranger",
   "en": "stranger",
   "label": "stranger",
-  "pos": null,
+  "pos": "n",
   "he": "זר (אדם לא מוכר)",
-  "district": "people"
+  "district": "people",
+  "example": "A stranger has asked me for directions.",
+  "target": "stranger",
+  "exampleHe": "אדם זר שאל אותי איך מגיעים.",
+  "distractors": [
+   "figure",
+   "youth",
+   "identity"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "youth",
   "en": "youth",
   "label": "youth",
-  "pos": null,
+  "pos": "n",
   "he": "נוער / נעורים",
-  "district": "people"
+  "district": "people",
+  "example": "He has spent his youth in a small village.",
+  "target": "youth",
+  "exampleHe": "הוא בילה את נעוריו בכפר קטן.",
+  "distractors": [
+   "identity",
+   "leisure",
+   "stranger"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "identity",
   "en": "identity",
   "label": "identity",
-  "pos": null,
+  "pos": "n",
   "he": "זהות",
-  "district": "people"
+  "district": "people",
+  "example": "Have you shown your identity card?",
+  "target": "identity",
+  "exampleHe": "הראית את תעודת הזהות שלך?",
+  "distractors": [
+   "youth",
+   "figure",
+   "favor"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "individual",
@@ -509,31 +1512,97 @@
   "label": "individual (adj)",
   "pos": "adj",
   "he": "אישי, של הפרט",
-  "district": "people"
+  "district": "people",
+  "example": "Every student has received individual help.",
+  "target": "individual",
+  "exampleHe": "כל תלמיד קיבל עזרה אישית.",
+  "distractors": [
+   "vegetarian",
+   "curly",
+   "slim"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "belong",
   "en": "belong",
   "label": "belong",
-  "pos": null,
+  "pos": "v",
   "he": "להשתייך",
-  "district": "people"
+  "district": "people",
+  "example": "This bag has belonged to my family for years.",
+  "target": "belonged",
+  "exampleHe": "התיק הזה שייך למשפחה שלי כבר שנים.",
+  "distractors": [
+   "intend",
+   "apply",
+   "face"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "belong",
+   "n": "belongings"
+  },
+  "familyQuiz": {
+   "sentence": "Don't forget your ___ on the bus.",
+   "options": [
+    "belongings",
+    "belong",
+    "belonged"
+   ]
+  },
+  "v3": "belonged",
+  "golden": false
  },
  {
   "id": "figure",
   "en": "figure",
   "label": "figure",
-  "pos": null,
+  "pos": "n",
   "he": "דמות / מספר",
-  "district": "people"
+  "district": "people",
+  "example": "I have drawn a funny figure in my notebook.",
+  "target": "figure",
+  "exampleHe": "ציירתי דמות מצחיקה במחברת שלי.",
+  "distractors": [
+   "stranger",
+   "cartoon",
+   "comedy"
+  ],
+  "altMeaning": {
+   "he": "מספר, ספרה",
+   "en": "The figure 7 is my lucky number.",
+   "exampleHe": "הספרה 7 היא המספר שלי למזל."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "vegetarian",
   "en": "vegetarian",
   "label": "vegetarian",
-  "pos": null,
+  "pos": "adj",
   "he": "צמחוני",
-  "district": "people"
+  "district": "people",
+  "example": "She has been a vegetarian since 2022.",
+  "target": "vegetarian",
+  "exampleHe": "היא צמחונית מאז 2022.",
+  "distractors": [
+   "slim",
+   "angry",
+   "curly"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "comedy",
@@ -541,7 +1610,20 @@
   "label": "comedy (n)",
   "pos": "n",
   "he": "קומדיה",
-  "district": "people"
+  "district": "people",
+  "example": "Have you seen the new comedy?",
+  "target": "comedy",
+  "exampleHe": "ראית את הקומדיה החדשה?",
+  "distractors": [
+   "cartoon",
+   "leisure",
+   "stress"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "cartoon",
@@ -549,15 +1631,41 @@
   "label": "cartoon (n)",
   "pos": "n",
   "he": "סרט מצויר / קריקטורה",
-  "district": "people"
+  "district": "people",
+  "example": "My little brother has watched this cartoon ten times.",
+  "target": "cartoon",
+  "exampleHe": "אחי הקטן צפה בסרט המצויר הזה עשר פעמים.",
+  "distractors": [
+   "comedy",
+   "figure",
+   "leisure"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "leisure",
   "en": "leisure",
   "label": "leisure",
-  "pos": null,
+  "pos": "n",
   "he": "פנאי",
-  "district": "people"
+  "district": "people",
+  "example": "I haven't had much leisure time this week.",
+  "target": "leisure",
+  "exampleHe": "לא היה לי הרבה זמן פנאי השבוע.",
+  "distractors": [
+   "stress",
+   "comedy",
+   "youth"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "stress",
@@ -565,15 +1673,41 @@
   "label": "stress (n)",
   "pos": "n",
   "he": "לחץ",
-  "district": "people"
+  "district": "people",
+  "example": "The exams have caused me a lot of stress.",
+  "target": "stress",
+  "exampleHe": "המבחנים גרמו לי להרבה לחץ.",
+  "distractors": [
+   "leisure",
+   "favor",
+   "identity"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "catch-someone-s-attention",
   "en": "catch someone's attention",
   "label": "catch someone's attention",
-  "pos": null,
+  "pos": "phrase",
   "he": "למשוך תשומת לב של מישהו",
-  "district": "people"
+  "district": "people",
+  "example": "The bright poster has caught my attention.",
+  "target": "caught my attention",
+  "exampleHe": "הפוסטר הצבעוני משך את תשומת הלב שלי.",
+  "distractors": [
+   "face",
+   "approve-of",
+   "hope-to-do"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "caught",
+  "golden": false
  },
  {
   "id": "face",
@@ -581,143 +1715,399 @@
   "label": "face (v)",
   "pos": "v",
   "he": "להתמודד עם",
-  "district": "people"
+  "district": "people",
+  "example": "She has faced many problems this year.",
+  "target": "faced",
+  "exampleHe": "היא התמודדה עם הרבה בעיות השנה.",
+  "distractors": [
+   "apply",
+   "intend",
+   "belong"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "faced",
+  "golden": false
  },
  {
   "id": "favor",
   "en": "favor",
   "label": "favor",
-  "pos": null,
+  "pos": "n",
   "he": "טובה",
-  "district": "people"
+  "district": "people",
+  "example": "My neighbor has done me a big favor.",
+  "target": "favor",
+  "exampleHe": "השכן שלי עשה לי טובה גדולה.",
+  "distractors": [
+   "stress",
+   "identity",
+   "leisure"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "approve-of",
   "en": "approve (of)",
   "label": "approve (of)",
-  "pos": null,
+  "pos": "v",
   "he": "לאשר / להסכים עם",
-  "district": "people"
+  "district": "people",
+  "example": "My parents have approved of my plan.",
+  "target": "approved of",
+  "exampleHe": "ההורים שלי הסכימו עם התוכנית שלי.",
+  "distractors": [
+   "apply",
+   "intend",
+   "belong"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "approved of",
+  "golden": false
  },
  {
   "id": "apply",
   "en": "apply",
   "label": "apply",
-  "pos": null,
+  "pos": "v",
   "he": "להגיש בקשה / מועמדות",
-  "district": "people"
+  "district": "people",
+  "example": "I have applied for a summer job.",
+  "target": "applied",
+  "exampleHe": "הגשתי מועמדות לעבודת קיץ.",
+  "distractors": [
+   "intend",
+   "approve-of",
+   "face"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "apply",
+   "n": "application"
+  },
+  "familyQuiz": {
+   "sentence": "I have filled in the ___ form.",
+   "options": [
+    "application",
+    "apply",
+    "applied"
+   ]
+  },
+  "v3": "applied",
+  "golden": false
  },
  {
   "id": "intend",
   "en": "intend",
   "label": "intend",
-  "pos": null,
+  "pos": "v",
   "he": "להתכוון",
-  "district": "people"
+  "district": "people",
+  "example": "I have always intended to learn Spanish.",
+  "target": "intended",
+  "exampleHe": "תמיד התכוונתי ללמוד ספרדית.",
+  "distractors": [
+   "hope-to-do",
+   "apply",
+   "belong"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "intended",
+  "golden": false
  },
  {
   "id": "hope-to-do",
   "en": "hope to do",
   "label": "hope to do",
-  "pos": null,
+  "pos": "phrase",
   "he": "לקוות לעשות",
-  "district": "people"
+  "district": "people",
+  "example": "I hope to visit Japan one day.",
+  "target": "hope to",
+  "exampleHe": "אני מקווה לבקר ביפן יום אחד.",
+  "distractors": [
+   "intend",
+   "apply",
+   "face"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "hoped to",
+  "golden": false
  },
  {
   "id": "apart-from",
   "en": "apart from",
   "label": "apart from",
-  "pos": null,
+  "pos": "prep",
   "he": "חוץ מ-",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "Apart from Dan, everyone has arrived.",
+  "target": "Apart from",
+  "exampleHe": "חוץ מדן, כולם הגיעו.",
+  "distractors": [
+   "as-if",
+   "either-or",
+   "by"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "as-if",
   "en": "as if",
   "label": "as if",
-  "pos": null,
+  "pos": "conj",
   "he": "כאילו",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "He looks as if he has seen a ghost.",
+  "target": "as if",
+  "exampleHe": "הוא נראה כאילו ראה רוח רפאים.",
+  "distractors": [
+   "apart-from",
+   "whether",
+   "since"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "by",
   "en": "by",
   "label": "by",
-  "pos": null,
+  "pos": "prep",
   "he": "עד (זמן) / על ידי / ליד",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I have to finish the project by Friday.",
+  "target": "by",
+  "exampleHe": "אני צריך לסיים את הפרויקט עד יום שישי.",
+  "distractors": [
+   "since",
+   "apart-from",
+   "whether"
+  ],
+  "altMeaning": {
+   "he": "על ידי",
+   "en": "This book was written by my aunt.",
+   "exampleHe": "הספר הזה נכתב על ידי דודה שלי."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "could",
   "en": "could",
   "label": "could",
-  "pos": null,
+  "pos": "modal",
   "he": "יכול היה / אולי",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "When I was six, I could already read.",
+  "target": "could",
+  "exampleHe": "כשהייתי בן שש, כבר יכולתי לקרוא.",
+  "distractors": [
+   "would-rather",
+   "i-suppose",
+   "don-t-mind"
+  ],
+  "altMeaning": {
+   "he": "אולי",
+   "en": "It could rain later, so take an umbrella.",
+   "exampleHe": "אולי ירד גשם אחר כך, אז קח מטרייה."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "either-or",
   "en": "either … or",
   "label": "either … or",
-  "pos": null,
+  "pos": "conj",
   "he": "או … או",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "You can either stay here or come with us.",
+  "target": "either",
+  "exampleHe": "אתה יכול או להישאר כאן או לבוא איתנו.",
+  "distractors": [
+   "whether",
+   "apart-from",
+   "as-if"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "whether",
   "en": "whether",
   "label": "whether",
-  "pos": null,
+  "pos": "conj",
   "he": "אם, האם",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I don't know whether he has finished.",
+  "target": "whether",
+  "exampleHe": "אני לא יודע אם הוא סיים.",
+  "distractors": [
+   "either-or",
+   "as-if",
+   "since"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "since",
   "en": "since",
   "label": "since",
-  "pos": null,
+  "pos": "prep",
   "he": "מאז / מכיוון ש-",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "We have lived here since 2019.",
+  "target": "since",
+  "exampleHe": "אנחנו גרים כאן מאז 2019.",
+  "distractors": [
+   "by",
+   "the-other-day",
+   "whether"
+  ],
+  "altMeaning": {
+   "he": "מכיוון ש-",
+   "en": "Since it's raining, we'll stay home.",
+   "exampleHe": "מכיוון שיורד גשם, נישאר בבית."
+  },
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": true
  },
  {
   "id": "the-other-day",
   "en": "the other day",
   "label": "the other day",
-  "pos": null,
+  "pos": "phrase",
   "he": "לפני כמה ימים",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I met your brother the other day.",
+  "target": "the other day",
+  "exampleHe": "פגשתי את אחיך לפני כמה ימים.",
+  "distractors": [
+   "since",
+   "things-like-that",
+   "by"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": true
  },
  {
   "id": "things-like-that",
   "en": "things like that",
   "label": "things like that",
-  "pos": null,
+  "pos": "phrase",
   "he": "דברים כאלה",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I have always loved hiking, camping and things like that.",
+  "target": "things like that",
+  "exampleHe": "תמיד אהבתי טיולים, קמפינג ודברים כאלה.",
+  "distractors": [
+   "the-other-day",
+   "i-suppose",
+   "apart-from"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "i-suppose",
   "en": "I suppose",
   "label": "I suppose",
-  "pos": null,
+  "pos": "phrase",
   "he": "אני מניח",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I suppose they have already left.",
+  "target": "I suppose",
+  "exampleHe": "אני מניח שהם כבר יצאו.",
+  "distractors": [
+   "don-t-mind",
+   "would-rather",
+   "wonder"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "don-t-mind",
   "en": "don't mind",
   "label": "don't mind",
-  "pos": null,
+  "pos": "phrase",
   "he": "לא אכפת לי, לא מפריע לי",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I don't mind waiting for you.",
+  "target": "don't mind",
+  "exampleHe": "לא אכפת לי לחכות לך.",
+  "distractors": [
+   "would-rather",
+   "i-suppose",
+   "wonder"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "would-rather",
   "en": "would rather",
   "label": "would rather",
-  "pos": null,
+  "pos": "phrase",
   "he": "הייתי מעדיף",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I would rather stay at home tonight.",
+  "target": "would rather",
+  "exampleHe": "הייתי מעדיף להישאר בבית הערב.",
+  "distractors": [
+   "don-t-mind",
+   "i-suppose",
+   "could"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "wonder",
@@ -725,39 +2115,114 @@
   "label": "wonder (v)",
   "pos": "v",
   "he": "לתהות",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I have often wondered about life on other planets.",
+  "target": "wondered",
+  "exampleHe": "לא פעם תהיתי על חיים בכוכבי לכת אחרים.",
+  "distractors": [
+   "end-up",
+   "i-suppose",
+   "stop-from"
+  ],
+  "altMeaning": null,
+  "family": {
+   "v": "wonder",
+   "adj": "wonderful"
+  },
+  "familyQuiz": {
+   "sentence": "The trip has been ___!",
+   "options": [
+    "wonderful",
+    "wonder",
+    "wondered"
+   ]
+  },
+  "v3": "wondered",
+  "golden": false
  },
  {
   "id": "end-up",
   "en": "end up",
   "label": "end up",
-  "pos": null,
+  "pos": "phrase",
   "he": "למצוא את עצמו בסוף",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "We have ended up at the wrong station!",
+  "target": "ended up",
+  "exampleHe": "מצאנו את עצמנו בסוף בתחנה הלא נכונה!",
+  "distractors": [
+   "wonder",
+   "stop-from",
+   "would-rather"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "ended up",
+  "golden": false
  },
  {
   "id": "basic",
   "en": "basic",
   "label": "basic",
-  "pos": null,
+  "pos": "adj",
   "he": "בסיסי",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "I have learned some basic Spanish.",
+  "target": "basic",
+  "exampleHe": "למדתי קצת ספרדית בסיסית.",
+  "distractors": [
+   "widely",
+   "experience",
+   "things-like-that"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "widely",
   "en": "widely",
   "label": "widely",
-  "pos": null,
+  "pos": "adv",
   "he": "באופן נרחב",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "English has become widely used around the world.",
+  "target": "widely",
+  "exampleHe": "אנגלית נעשתה בשימוש נרחב בכל העולם.",
+  "distractors": [
+   "basic",
+   "either-or",
+   "whether"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": null,
+  "golden": false
  },
  {
   "id": "stop-from",
   "en": "stop (from)",
   "label": "stop (from)",
-  "pos": null,
+  "pos": "v",
   "he": "למנוע מ-",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "The rain hasn't stopped us from playing.",
+  "target": "stopped us from",
+  "exampleHe": "הגשם לא מנע מאיתנו לשחק.",
+  "distractors": [
+   "end-up",
+   "wonder",
+   "would-rather"
+  ],
+  "altMeaning": null,
+  "family": null,
+  "familyQuiz": null,
+  "v3": "stopped",
+  "golden": false
  },
  {
   "id": "experience",
@@ -765,6 +2230,33 @@
   "label": "experience (n)",
   "pos": "n",
   "he": "ניסיון / חוויה",
-  "district": "bridge"
+  "district": "bridge",
+  "example": "Have you had any experience with animals?",
+  "target": "experience",
+  "exampleHe": "האם יש לך ניסיון עם בעלי חיים?",
+  "distractors": [
+   "basic",
+   "the-other-day",
+   "things-like-that"
+  ],
+  "altMeaning": {
+   "he": "חוויה",
+   "en": "The trip was an amazing experience.",
+   "exampleHe": "הטיול היה חוויה מדהימה."
+  },
+  "family": {
+   "n": "experience",
+   "adj": "experienced"
+  },
+  "familyQuiz": {
+   "sentence": "She is an ___ volunteer.",
+   "options": [
+    "experienced",
+    "experience",
+    "experiencing"
+   ]
+  },
+  "v3": null,
+  "golden": true
  }
 ]
