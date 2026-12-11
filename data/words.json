@@ -1,0 +1,770 @@
+[
+ {
+  "id": "budget",
+  "en": "budget",
+  "label": "budget",
+  "pos": null,
+  "he": "תקציב",
+  "district": "money"
+ },
+ {
+  "id": "currency",
+  "en": "currency",
+  "label": "currency",
+  "pos": null,
+  "he": "מטבע (של מדינה)",
+  "district": "money"
+ },
+ {
+  "id": "income",
+  "en": "income",
+  "label": "income",
+  "pos": null,
+  "he": "הכנסה",
+  "district": "money"
+ },
+ {
+  "id": "tax",
+  "en": "tax",
+  "label": "tax (n)",
+  "pos": "n",
+  "he": "מס",
+  "district": "money"
+ },
+ {
+  "id": "savings",
+  "en": "savings",
+  "label": "savings",
+  "pos": null,
+  "he": "חסכונות",
+  "district": "money"
+ },
+ {
+  "id": "payment",
+  "en": "payment",
+  "label": "payment",
+  "pos": null,
+  "he": "תשלום",
+  "district": "money"
+ },
+ {
+  "id": "receipt",
+  "en": "receipt",
+  "label": "receipt",
+  "pos": null,
+  "he": "קבלה",
+  "district": "money"
+ },
+ {
+  "id": "tip",
+  "en": "tip",
+  "label": "tip (n)",
+  "pos": "n",
+  "he": "טיפ, תשר / עצה",
+  "district": "money"
+ },
+ {
+  "id": "rate",
+  "en": "rate",
+  "label": "rate (n)",
+  "pos": "n",
+  "he": "שער (המרה) / קצב",
+  "district": "money"
+ },
+ {
+  "id": "sale",
+  "en": "sale",
+  "label": "sale",
+  "pos": null,
+  "he": "מכירה / מבצע",
+  "district": "money"
+ },
+ {
+  "id": "wallet",
+  "en": "wallet",
+  "label": "wallet",
+  "pos": null,
+  "he": "ארנק",
+  "district": "money"
+ },
+ {
+  "id": "exchange",
+  "en": "exchange",
+  "label": "exchange (n)",
+  "pos": "n",
+  "he": "החלפה, המרה",
+  "district": "money"
+ },
+ {
+  "id": "economy",
+  "en": "economy",
+  "label": "economy",
+  "pos": null,
+  "he": "כלכלה",
+  "district": "money"
+ },
+ {
+  "id": "billion",
+  "en": "billion",
+  "label": "billion",
+  "pos": null,
+  "he": "מיליארד",
+  "district": "money"
+ },
+ {
+  "id": "property",
+  "en": "property",
+  "label": "property",
+  "pos": null,
+  "he": "רכוש, נכס",
+  "district": "money"
+ },
+ {
+  "id": "be-short-of",
+  "en": "be short of",
+  "label": "be short of",
+  "pos": null,
+  "he": "לא להיות לו מספיק, לחסור",
+  "district": "money"
+ },
+ {
+  "id": "estimate",
+  "en": "estimate",
+  "label": "estimate (v)",
+  "pos": "v",
+  "he": "להעריך (כמות)",
+  "district": "money"
+ },
+ {
+  "id": "convert",
+  "en": "convert",
+  "label": "convert (v)",
+  "pos": "v",
+  "he": "להמיר",
+  "district": "money"
+ },
+ {
+  "id": "accommodations",
+  "en": "accommodations",
+  "label": "accommodations",
+  "pos": null,
+  "he": "מקומות לינה",
+  "district": "travel"
+ },
+ {
+  "id": "caf",
+  "en": "café",
+  "label": "café",
+  "pos": null,
+  "he": "בית קפה",
+  "district": "travel"
+ },
+ {
+  "id": "the-sights",
+  "en": "the sights",
+  "label": "the sights",
+  "pos": null,
+  "he": "אתרי התיירות",
+  "district": "travel"
+ },
+ {
+  "id": "driver-s-license",
+  "en": "driver's license",
+  "label": "driver's license",
+  "pos": null,
+  "he": "רישיון נהיגה",
+  "district": "travel"
+ },
+ {
+  "id": "vehicle",
+  "en": "vehicle",
+  "label": "vehicle",
+  "pos": null,
+  "he": "כלי רכב",
+  "district": "travel"
+ },
+ {
+  "id": "tire",
+  "en": "tire",
+  "label": "tire (n)",
+  "pos": "n",
+  "he": "צמיג",
+  "district": "travel"
+ },
+ {
+  "id": "package",
+  "en": "package",
+  "label": "package",
+  "pos": null,
+  "he": "חבילה",
+  "district": "travel"
+ },
+ {
+  "id": "stay",
+  "en": "stay",
+  "label": "stay (v)",
+  "pos": "v",
+  "he": "להישאר / להתאכסן",
+  "district": "travel"
+ },
+ {
+  "id": "postpone",
+  "en": "postpone",
+  "label": "postpone",
+  "pos": null,
+  "he": "לדחות (למועד מאוחר)",
+  "district": "travel"
+ },
+ {
+  "id": "top",
+  "en": "top",
+  "label": "top (adj)",
+  "pos": "adj",
+  "he": "עליון, המוביל",
+  "district": "travel"
+ },
+ {
+  "id": "spare",
+  "en": "spare",
+  "label": "spare (adj)",
+  "pos": "adj",
+  "he": "רזרבי / פנוי",
+  "district": "travel"
+ },
+ {
+  "id": "broad",
+  "en": "broad",
+  "label": "broad",
+  "pos": null,
+  "he": "רחב",
+  "district": "travel"
+ },
+ {
+  "id": "keep-in-touch",
+  "en": "keep in touch",
+  "label": "keep in touch",
+  "pos": null,
+  "he": "לשמור על קשר",
+  "district": "travel"
+ },
+ {
+  "id": "miss-someone",
+  "en": "miss (someone)",
+  "label": "miss (someone)",
+  "pos": null,
+  "he": "להתגעגע (למישהו)",
+  "district": "travel"
+ },
+ {
+  "id": "file",
+  "en": "file",
+  "label": "file (n)",
+  "pos": "n",
+  "he": "קובץ / תיק",
+  "district": "travel"
+ },
+ {
+  "id": "link",
+  "en": "link",
+  "label": "link (n)",
+  "pos": "n",
+  "he": "קישור",
+  "district": "travel"
+ },
+ {
+  "id": "change",
+  "en": "change",
+  "label": "change (v)",
+  "pos": "v",
+  "he": "לשנות / להחליף",
+  "district": "travel"
+ },
+ {
+  "id": "commit",
+  "en": "commit",
+  "label": "commit",
+  "pos": null,
+  "he": "להתחייב",
+  "district": "pets"
+ },
+ {
+  "id": "commitment",
+  "en": "commitment",
+  "label": "commitment",
+  "pos": null,
+  "he": "מחויבות, התחייבות",
+  "district": "pets"
+ },
+ {
+  "id": "contribute",
+  "en": "contribute",
+  "label": "contribute",
+  "pos": null,
+  "he": "לתרום",
+  "district": "pets"
+ },
+ {
+  "id": "contribution",
+  "en": "contribution",
+  "label": "contribution",
+  "pos": null,
+  "he": "תרומה",
+  "district": "pets"
+ },
+ {
+  "id": "organizer",
+  "en": "organizer",
+  "label": "organizer",
+  "pos": null,
+  "he": "מארגן",
+  "district": "pets"
+ },
+ {
+  "id": "kindness",
+  "en": "kindness",
+  "label": "kindness",
+  "pos": null,
+  "he": "טוב לב",
+  "district": "pets"
+ },
+ {
+  "id": "reward",
+  "en": "reward",
+  "label": "reward (n)",
+  "pos": "n",
+  "he": "פרס, תגמול",
+  "district": "pets"
+ },
+ {
+  "id": "bring-someone-happiness",
+  "en": "bring someone happiness",
+  "label": "bring someone happiness",
+  "pos": null,
+  "he": "להשמיח מישהו",
+  "district": "pets"
+ },
+ {
+  "id": "do-one-s-best",
+  "en": "do one's best",
+  "label": "do one's best",
+  "pos": null,
+  "he": "לעשות כמיטב יכולתו",
+  "district": "pets"
+ },
+ {
+  "id": "be-willing-to",
+  "en": "be willing to",
+  "label": "be willing to",
+  "pos": null,
+  "he": "להיות מוכן ל-",
+  "district": "pets"
+ },
+ {
+  "id": "bandage",
+  "en": "bandage",
+  "label": "bandage (n)",
+  "pos": "n",
+  "he": "תחבושת",
+  "district": "pets"
+ },
+ {
+  "id": "treat",
+  "en": "treat",
+  "label": "treat (v)",
+  "pos": "v",
+  "he": "לטפל ב- / להתייחס ל- / לפנק",
+  "district": "pets"
+ },
+ {
+  "id": "service",
+  "en": "service",
+  "label": "service (n)",
+  "pos": "n",
+  "he": "שירות",
+  "district": "pets"
+ },
+ {
+  "id": "seek",
+  "en": "seek",
+  "label": "seek",
+  "pos": null,
+  "he": "לחפש, לבקש",
+  "district": "pets"
+ },
+ {
+  "id": "surround",
+  "en": "surround",
+  "label": "surround",
+  "pos": null,
+  "he": "להקיף",
+  "district": "pets"
+ },
+ {
+  "id": "wrap",
+  "en": "wrap",
+  "label": "wrap (v)",
+  "pos": "v",
+  "he": "לעטוף",
+  "district": "pets"
+ },
+ {
+  "id": "wish-somebody-luck",
+  "en": "wish somebody luck",
+  "label": "wish somebody luck",
+  "pos": null,
+  "he": "לאחל למישהו בהצלחה",
+  "district": "pets"
+ },
+ {
+  "id": "client",
+  "en": "client",
+  "label": "client",
+  "pos": null,
+  "he": "לקוח",
+  "district": "pets"
+ },
+ {
+  "id": "program",
+  "en": "program",
+  "label": "program (n)",
+  "pos": "n",
+  "he": "תוכנית",
+  "district": "pets"
+ },
+ {
+  "id": "represent",
+  "en": "represent",
+  "label": "represent",
+  "pos": null,
+  "he": "לייצג",
+  "district": "pets"
+ },
+ {
+  "id": "successfully",
+  "en": "successfully",
+  "label": "successfully",
+  "pos": null,
+  "he": "בהצלחה",
+  "district": "pets"
+ },
+ {
+  "id": "construction",
+  "en": "construction",
+  "label": "construction",
+  "pos": null,
+  "he": "בנייה",
+  "district": "pets"
+ },
+ {
+  "id": "angry",
+  "en": "angry",
+  "label": "angry",
+  "pos": null,
+  "he": "כועס",
+  "district": "people"
+ },
+ {
+  "id": "curly",
+  "en": "curly",
+  "label": "curly",
+  "pos": null,
+  "he": "מתולתל",
+  "district": "people"
+ },
+ {
+  "id": "slim",
+  "en": "slim",
+  "label": "slim",
+  "pos": null,
+  "he": "רזה",
+  "district": "people"
+ },
+ {
+  "id": "stranger",
+  "en": "stranger",
+  "label": "stranger",
+  "pos": null,
+  "he": "זר (אדם לא מוכר)",
+  "district": "people"
+ },
+ {
+  "id": "youth",
+  "en": "youth",
+  "label": "youth",
+  "pos": null,
+  "he": "נוער / נעורים",
+  "district": "people"
+ },
+ {
+  "id": "identity",
+  "en": "identity",
+  "label": "identity",
+  "pos": null,
+  "he": "זהות",
+  "district": "people"
+ },
+ {
+  "id": "individual",
+  "en": "individual",
+  "label": "individual (adj)",
+  "pos": "adj",
+  "he": "אישי, של הפרט",
+  "district": "people"
+ },
+ {
+  "id": "belong",
+  "en": "belong",
+  "label": "belong",
+  "pos": null,
+  "he": "להשתייך",
+  "district": "people"
+ },
+ {
+  "id": "figure",
+  "en": "figure",
+  "label": "figure",
+  "pos": null,
+  "he": "דמות / מספר",
+  "district": "people"
+ },
+ {
+  "id": "vegetarian",
+  "en": "vegetarian",
+  "label": "vegetarian",
+  "pos": null,
+  "he": "צמחוני",
+  "district": "people"
+ },
+ {
+  "id": "comedy",
+  "en": "comedy",
+  "label": "comedy (n)",
+  "pos": "n",
+  "he": "קומדיה",
+  "district": "people"
+ },
+ {
+  "id": "cartoon",
+  "en": "cartoon",
+  "label": "cartoon (n)",
+  "pos": "n",
+  "he": "סרט מצויר / קריקטורה",
+  "district": "people"
+ },
+ {
+  "id": "leisure",
+  "en": "leisure",
+  "label": "leisure",
+  "pos": null,
+  "he": "פנאי",
+  "district": "people"
+ },
+ {
+  "id": "stress",
+  "en": "stress",
+  "label": "stress (n)",
+  "pos": "n",
+  "he": "לחץ",
+  "district": "people"
+ },
+ {
+  "id": "catch-someone-s-attention",
+  "en": "catch someone's attention",
+  "label": "catch someone's attention",
+  "pos": null,
+  "he": "למשוך תשומת לב של מישהו",
+  "district": "people"
+ },
+ {
+  "id": "face",
+  "en": "face",
+  "label": "face (v)",
+  "pos": "v",
+  "he": "להתמודד עם",
+  "district": "people"
+ },
+ {
+  "id": "favor",
+  "en": "favor",
+  "label": "favor",
+  "pos": null,
+  "he": "טובה",
+  "district": "people"
+ },
+ {
+  "id": "approve-of",
+  "en": "approve (of)",
+  "label": "approve (of)",
+  "pos": null,
+  "he": "לאשר / להסכים עם",
+  "district": "people"
+ },
+ {
+  "id": "apply",
+  "en": "apply",
+  "label": "apply",
+  "pos": null,
+  "he": "להגיש בקשה / מועמדות",
+  "district": "people"
+ },
+ {
+  "id": "intend",
+  "en": "intend",
+  "label": "intend",
+  "pos": null,
+  "he": "להתכוון",
+  "district": "people"
+ },
+ {
+  "id": "hope-to-do",
+  "en": "hope to do",
+  "label": "hope to do",
+  "pos": null,
+  "he": "לקוות לעשות",
+  "district": "people"
+ },
+ {
+  "id": "apart-from",
+  "en": "apart from",
+  "label": "apart from",
+  "pos": null,
+  "he": "חוץ מ-",
+  "district": "bridge"
+ },
+ {
+  "id": "as-if",
+  "en": "as if",
+  "label": "as if",
+  "pos": null,
+  "he": "כאילו",
+  "district": "bridge"
+ },
+ {
+  "id": "by",
+  "en": "by",
+  "label": "by",
+  "pos": null,
+  "he": "עד (זמן) / על ידי / ליד",
+  "district": "bridge"
+ },
+ {
+  "id": "could",
+  "en": "could",
+  "label": "could",
+  "pos": null,
+  "he": "יכול היה / אולי",
+  "district": "bridge"
+ },
+ {
+  "id": "either-or",
+  "en": "either … or",
+  "label": "either … or",
+  "pos": null,
+  "he": "או … או",
+  "district": "bridge"
+ },
+ {
+  "id": "whether",
+  "en": "whether",
+  "label": "whether",
+  "pos": null,
+  "he": "אם, האם",
+  "district": "bridge"
+ },
+ {
+  "id": "since",
+  "en": "since",
+  "label": "since",
+  "pos": null,
+  "he": "מאז / מכיוון ש-",
+  "district": "bridge"
+ },
+ {
+  "id": "the-other-day",
+  "en": "the other day",
+  "label": "the other day",
+  "pos": null,
+  "he": "לפני כמה ימים",
+  "district": "bridge"
+ },
+ {
+  "id": "things-like-that",
+  "en": "things like that",
+  "label": "things like that",
+  "pos": null,
+  "he": "דברים כאלה",
+  "district": "bridge"
+ },
+ {
+  "id": "i-suppose",
+  "en": "I suppose",
+  "label": "I suppose",
+  "pos": null,
+  "he": "אני מניח",
+  "district": "bridge"
+ },
+ {
+  "id": "don-t-mind",
+  "en": "don't mind",
+  "label": "don't mind",
+  "pos": null,
+  "he": "לא אכפת לי, לא מפריע לי",
+  "district": "bridge"
+ },
+ {
+  "id": "would-rather",
+  "en": "would rather",
+  "label": "would rather",
+  "pos": null,
+  "he": "הייתי מעדיף",
+  "district": "bridge"
+ },
+ {
+  "id": "wonder",
+  "en": "wonder",
+  "label": "wonder (v)",
+  "pos": "v",
+  "he": "לתהות",
+  "district": "bridge"
+ },
+ {
+  "id": "end-up",
+  "en": "end up",
+  "label": "end up",
+  "pos": null,
+  "he": "למצוא את עצמו בסוף",
+  "district": "bridge"
+ },
+ {
+  "id": "basic",
+  "en": "basic",
+  "label": "basic",
+  "pos": null,
+  "he": "בסיסי",
+  "district": "bridge"
+ },
+ {
+  "id": "widely",
+  "en": "widely",
+  "label": "widely",
+  "pos": null,
+  "he": "באופן נרחב",
+  "district": "bridge"
+ },
+ {
+  "id": "stop-from",
+  "en": "stop (from)",
+  "label": "stop (from)",
+  "pos": null,
+  "he": "למנוע מ-",
+  "district": "bridge"
+ },
+ {
+  "id": "experience",
+  "en": "experience",
+  "label": "experience (n)",
+  "pos": "n",
+  "he": "ניסיון / חוויה",
+  "district": "bridge"
+ }
+]
